@@ -1,0 +1,341 @@
+{
+    "metadata": {
+        "unite": "Physique",
+        "niveau": "Terminale C-D",
+        "lecon": "Leçon 4",
+        "titre": "Forces et champs électriques ou électrostatiques",
+        "description": "Évaluation sur la quantification de la charge, la loi de Coulomb, le champ électrique, les lignes de champ et le champ uniforme."
+    },
+    "questions": [
+        {
+            "question": "Quelle est la valeur de la charge élémentaire e ?",
+            "options": [
+                "$1,602 \\times 10^{-19} \\text{ C}$",
+                "$1,602 \\times 10^{19} \\text{ C}$",
+                "$9,1 \\times 10^{-31} \\text{ C}$",
+                "$1,67 \\times 10^{-27} \\text{ C}$"
+            ],
+            "correct": 0,
+            "explication": "La charge élémentaire e vaut $1,602 \\times 10^{-19} \\text{ C}$ ; c'est la charge du proton et de l'électron en valeur absolue."
+        },
+        {
+            "question": "Pourquoi n'observe-t-on jamais de quarks à l'état libre ?",
+            "options": [
+                "Parce qu'ils ont une charge trop faible.",
+                "Parce qu'ils sont confinés à l'intérieur des protons et des neutrons.",
+                "Parce qu'ils sont instables.",
+                "Parce qu'ils sont trop lourds."
+            ],
+            "correct": 1,
+            "explication": "Le cours indique qu'il y a de bonnes raisons théoriques de croire que les quarks restent confinés à l'intérieur du proton et du neutron."
+        },
+        {
+            "question": "Quelle est la conséquence de l'existence des quarks sur la charge électrique observable ?",
+            "options": [
+                "La charge électrique peut prendre n'importe quelle valeur.",
+                "La charge électrique est toujours un multiple entier de la charge élémentaire e.",
+                "La charge électrique n'existe que sous forme de charges fractionnaires.",
+                "La charge électrique est toujours nulle."
+            ],
+            "correct": 1,
+            "explication": "Les charges observées sont toujours des multiples entiers de la charge élémentaire e = 1,602.10^{-19} C, la charge est quantifiée."
+        },
+        {
+            "question": "Quel type d'interaction existe-t-il entre un proton et un électron ?",
+            "options": [
+                "Une interaction gravitationnelle seulement.",
+                "Une interaction électrique attractive.",
+                "Une interaction électrique répulsive.",
+                "Aucune interaction."
+            ],
+            "correct": 1,
+            "explication": "Le proton et l'électron portent des charges de signes opposés, ils s'attirent donc électriquement."
+        },
+        {
+            "question": "Dans l'expérience de frottement de deux règles en plastique, que observe-t-on ?",
+            "options": [
+                "Elles s'attirent.",
+                "Elles se repoussent.",
+                "Elles restent sans interaction.",
+                "Elles s'aimantent."
+            ],
+            "correct": 1,
+            "explication": "Deux règles en plastique frottées acquièrent des charges de même signe et se repoussent."
+        },
+        {
+            "question": "Pourquoi la force électrique se distingue-t-elle de la force gravitationnelle ?",
+            "options": [
+                "Elle est toujours attractive.",
+                "Elle peut être attractive ou répulsive.",
+                "Elle ne dépend pas de la distance.",
+                "Elle est proportionnelle aux masses."
+            ],
+            "correct": 1,
+            "explication": "La force gravitationnelle est toujours attractive, tandis que la force électrique peut être attractive (charges opposées) ou répulsive (mêmes signes)."
+        },
+        {
+            "question": "Qu'est-ce qu'une charge ponctuelle ?",
+            "options": [
+                "Une charge dont les dimensions sont négligeables devant la distance d'interaction.",
+                "Une charge de valeur nulle.",
+                "Une charge située à l'infini.",
+                "Une charge qui n'interagit pas avec les autres."
+            ],
+            "correct": 0,
+            "explication": "Le cours définit une charge ponctuelle comme un corps chargé dont les dimensions sont négligeables devant la distance d'interaction."
+        },
+        {
+            "question": "La loi de Coulomb exprime la force entre deux charges ponctuelles. Quelle est sa dépendance avec la distance ?",
+            "options": [
+                "Proportionnelle à la distance.",
+                "Inversement proportionnelle à la distance.",
+                "Proportionnelle au carré de la distance.",
+                "Inversement proportionnelle au carré de la distance."
+            ],
+            "correct": 3,
+            "explication": "Le module de la force est $F = k \\frac{|q_A||q_B|}{d^2}$ : inversement proportionnel au carré de la distance."
+        },
+        {
+            "question": "Que vaut la constante $k = \\frac{1}{4\\pi\\varepsilon_0}$ dans le vide ?",
+            "options": [
+                "$9 \\times 10^9 \\text{ N·m}^2/\\text{C}^2$",
+                "$8,85 \\times 10^{-12} \\text{ N·m}^2/\\text{C}^2$",
+                "$1,6 \\times 10^{-19} \\text{ N·m}^2/\\text{C}^2$",
+                "$6,67 \\times 10^{-11} \\text{ N·m}^2/\\text{C}^2$"
+            ],
+            "correct": 0,
+            "explication": "$k = 9.10^9 \\text{ SI}$ (N·m²/C²). $\\varepsilon_0 = 8,84.10^{-12}$ est la permittivité du vide."
+        },
+        {
+            "question": "Deux charges ponctuelles de même signe sont placées à une distance d. La force entre elles est :",
+            "options": [
+                "Attractive.",
+                "Répulsive.",
+                "Nulle.",
+                "Variable selon la température."
+            ],
+            "correct": 1,
+            "explication": "Deux charges de même signe se repoussent (force répulsive)."
+        },
+        {
+            "question": "Une charge $q_O = -10^{-6} \\text{ C}$ est en O. On place une charge $q_M$ en M tel que OM = 5 cm et on observe une force répulsive de 3,6 N. Quelle est la valeur de $q_M$ ?",
+            "options": [
+                "$10^{-6} \\text{ C}$",
+                "$-10^{-6} \\text{ C}$",
+                "$10^{-5} \\text{ C}$",
+                "$-10^{-5} \\text{ C}$"
+            ],
+            "correct": 0,
+            "explication": "Le calcul donne $|q_M| = 10^{-6} \\text{ C}$. Comme la force est répulsive, $q_M$ doit être de même signe que $q_O$, soit positif ($q_O$ est négatif). Donc $q_M = +10^{-6} \\text{ C}$."
+        },
+        {
+            "question": "Qu'appelle-t-on champ électrique ?",
+            "options": [
+                "Une région de l'espace où une charge est soumise à une force électrique.",
+                "Une propriété de la matière.",
+                "Un courant électrique.",
+                "Une force à distance."
+            ],
+            "correct": 0,
+            "explication": "Le champ électrique est défini comme toute région de l'espace où une charge électrique est soumise à une force électrique."
+        },
+        {
+            "question": "La relation fondamentale $\\vec{F} = q\\vec{E}$ permet de définir le champ électrique. Si $q$ est positive, que peut-on dire du sens de $\\vec{F}$ par rapport à $\\vec{E}$ ?",
+            "options": [
+                "Ils sont opposés.",
+                "Ils sont de même sens.",
+                "Ils sont perpendiculaires.",
+                "Ils n'ont pas de relation."
+            ],
+            "correct": 1,
+            "explication": "Pour $q>0$, $\\vec{F}$ et $\\vec{E}$ ont le même sens. Pour $q<0$, ils sont opposés."
+        },
+        {
+            "question": "L'unité du champ électrique dans le système international est :",
+            "options": [
+                "Le volt (V).",
+                "Le newton (N).",
+                "Le newton par coulomb (N·C⁻¹).",
+                "Le joule (J)."
+            ],
+            "correct": 2,
+            "explication": "$E = F/q$ donc unité : N/C (newton par coulomb)."
+        },
+        {
+            "question": "Quelle est l'expression du champ électrique créé par une charge ponctuelle $q_0$ en un point M à distance $r$ ?",
+            "options": [
+                "$\\vec{E}_M = k \\frac{q_0}{r^2} \\vec{u}_{OM}$",
+                "$\\vec{E}_M = k \\frac{|q_0|}{r} \\vec{u}_{OM}$",
+                "$\\vec{E}_M = k \\frac{q_0}{r} \\vec{u}_{OM}$",
+                "$\\vec{E}_M = k \\frac{|q_0|}{r^2} \\vec{u}_{OM}$"
+            ],
+            "correct": 0,
+            "explication": "Le vecteur champ est $\\vec{E}_M = k \\frac{q_0}{r^2} \\vec{u}_{OM}$, où $\\vec{u}_{OM}$ est le vecteur unitaire de O vers M."
+        },
+        {
+            "question": "Pour une charge source $q_0$ positive, le champ électrique qu'elle crée est :",
+            "options": [
+                "Centripète (dirigé vers la source).",
+                "Centrifuge (dirigé vers l'extérieur).",
+                "Nul.",
+                "Variable."
+            ],
+            "correct": 1,
+            "explication": "Si $q_0>0$, le champ s'éloigne de la source (centrifuge). Si $q_0<0$, il se dirige vers la source (centripète)."
+        },
+        {
+            "question": "Le principe de superposition s'applique pour le champ électrique. Que signifie-t-il ?",
+            "options": [
+                "Le champ total est la somme vectorielle des champs individuels.",
+                "Le champ total est la somme algébrique des champs individuels.",
+                "On ne peut pas additionner les champs.",
+                "Seul le champ le plus fort compte."
+            ],
+            "correct": 0,
+            "explication": "$\\vec{E}_M = \\sum \\vec{E}_{iM}$ : somme vectorielle des champs créés par chaque charge."
+        },
+        {
+            "question": "Dans l'exemple du carré (côté 20 cm) avec des charges égales aux sommets, que vaut le champ électrique au centre ? (Données : $k=9.10^9$, $q=2,2\\,?$ non spécifié, mais la formule donne $E_0 = k \\frac{q}{a^2} 4\\sqrt{2}$)",
+            "options": [
+                "$E_0 = 0$",
+                "$E_0 = k \\frac{q}{a^2} \\cdot 4\\sqrt{2}$",
+                "$E_0 = k \\frac{q}{a^2} \\cdot 2$",
+                "$E_0 = k \\frac{q}{a^2} \\cdot \\sqrt{2}$"
+            ],
+            "correct": 1,
+            "explication": "Le calcul du cours donne $E_0 = \\sqrt{E_1^2+E_2^2} = 2\\sqrt{2} E_A$ et $E_A = kq/OA^2$ avec $OA = a/\\sqrt{2}$, d'où $E_0 = k \\frac{q}{a^2} 4\\sqrt{2}$."
+        },
+        {
+            "question": "Qu'est-ce qu'une ligne de champ électrostatique ?",
+            "options": [
+                "Une courbe tangente en chaque point au vecteur champ.",
+                "La trajectoire d'une particule chargée.",
+                "Une droite reliant deux charges.",
+                "Une courbe perpendiculaire au vecteur champ."
+            ],
+            "correct": 0,
+            "explication": "Une ligne de champ est une courbe qui, en chacun de ses points, est tangente au vecteur champ électrostatique."
+        },
+        {
+            "question": "Dans la représentation des lignes de champ autour d'une charge ponctuelle positive, les lignes :",
+            "options": [
+                "Partent de la charge vers l'infini.",
+                "Arrivent de l'infini vers la charge.",
+                "Sont des cercles concentriques.",
+                "Sont des droites parallèles."
+            ],
+            "correct": 0,
+            "explication": "Pour une charge positive, les lignes de champ sont centrifuges (elles partent de la charge)."
+        },
+        {
+            "question": "Un champ électrique uniforme est caractérisé par :",
+            "options": [
+                "Un vecteur champ constant en direction, sens et module.",
+                "Un vecteur champ variable en module.",
+                "Des lignes de champ circulaires.",
+                "Un potentiel nul."
+            ],
+            "correct": 0,
+            "explication": "Un champ uniforme est constant en direction, sens et module dans une région de l'espace."
+        },
+        {
+            "question": "Entre les armatures d'un condensateur plan, le champ électrique est :",
+            "options": [
+                "Uniforme.",
+                "Variable.",
+                "Nul.",
+                "Radial."
+            ],
+            "correct": 0,
+            "explication": "Le champ entre deux plaques métalliques planes, parallèles et chargées est uniforme."
+        },
+        {
+            "question": "Soit deux plaques parallèles distantes de $d$, avec une différence de potentiel $U = V_B - V_A$ (A est la plaque négative, B la plaque positive). L'intensité du champ uniforme $E$ est donnée par :",
+            "options": [
+                "$E = U \\cdot d$",
+                "$E = \\frac{U}{d}$",
+                "$E = \\frac{d}{U}$",
+                "$E = U \\cdot d^2$"
+            ],
+            "correct": 1,
+            "explication": "$V_B - V_A = \\vec{E} \\cdot \\vec{BA} = E \\cdot d$ donc $E = \\frac{U}{d}$."
+        },
+        {
+            "question": "Dans un champ électrique uniforme, comment évolue le potentiel électrique dans le sens du champ ?",
+            "options": [
+                "Il augmente.",
+                "Il diminue.",
+                "Il reste constant.",
+                "Il varie sinusoïdalement."
+            ],
+            "correct": 1,
+            "explication": "Le champ électrique pointe vers les potentiels décroissants (de + vers -)."
+        },
+        {
+            "question": "Deux charges ponctuelles $q$ et $-q$ sont placées aux points A et B. La force exercée par $q$ sur $-q$ est :",
+            "options": [
+                "Attractive.",
+                "Répulsive.",
+                "Nulle.",
+                "Dépend de la distance."
+            ],
+            "correct": 0,
+            "explication": "Charges de signes opposés, donc attraction."
+        },
+        {
+            "question": "La permittivité du vide $\\varepsilon_0$ a pour valeur approximative :",
+            "options": [
+                "$8,85 \\times 10^{-12} \\text{ F·m}^{-1}$",
+                "$9 \\times 10^9 \\text{ F·m}^{-1}$",
+                "$1,6 \\times 10^{-19} \\text{ F·m}^{-1}$",
+                "$6,67 \\times 10^{-11} \\text{ F·m}^{-1}$"
+            ],
+            "correct": 0,
+            "explication": "$\\varepsilon_0 = 8,84.10^{-12} \\text{ SI}$ (farad par mètre)."
+        },
+        {
+            "question": "Quelle est l'expression de la force électrique entre deux charges ponctuelles $q_A$ et $q_B$ ?",
+            "options": [
+                "$\\vec{F}_{A/B} = k \\frac{q_A q_B}{d^2} \\vec{u}_{AB}$",
+                "$\\vec{F}_{A/B} = k \\frac{|q_A||q_B|}{d^2} \\vec{u}_{AB}$",
+                "$\\vec{F}_{A/B} = k \\frac{q_A q_B}{d} \\vec{u}_{AB}$",
+                "$\\vec{F}_{A/B} = k \\frac{q_A q_B}{d^2}$ (scalaire)"
+            ],
+            "correct": 0,
+            "explication": "L'expression vectorielle correcte est $\\vec{F}_{A/B} = k \\frac{q_A q_B}{d^2} \\vec{u}_{AB}$, où $\\vec{u}_{AB}$ est le vecteur unitaire de A vers B. Le signe de $q_A q_B$ donne le sens."
+        },
+        {
+            "question": "Un proton et un électron sont séparés par une distance $r$. Comparer la force électrique et la force gravitationnelle entre eux.",
+            "options": [
+                "La force électrique est beaucoup plus grande que la force gravitationnelle.",
+                "La force gravitationnelle est beaucoup plus grande.",
+                "Elles sont du même ordre de grandeur.",
+                "La force électrique est nulle."
+            ],
+            "correct": 0,
+            "explication": "La force électrique est prédominante à l'échelle atomique, bien plus intense que la force gravitationnelle."
+        },
+        {
+            "question": "Le vecteur champ électrique $\\vec{E}$ en un point M est défini à partir de la force exercée sur une charge d'essai $q$ : $\\vec{E} = \\frac{\\vec{F}}{q}$. Cette définition est valable :",
+            "options": [
+                "Quelle que soit la valeur de $q$.",
+                "Pour $q$ suffisamment petite pour ne pas perturber la distribution de charges sources.",
+                "Seulement si $q$ est positive.",
+                "Seulement si $q$ est négative."
+            ],
+            "correct": 1,
+            "explication": "La charge d'essai doit être suffisamment petite pour ne pas modifier le champ créé par les autres charges."
+        },
+        {
+            "question": "Que peut-on dire du travail de la force électrique lors du déplacement d'une charge le long d'une ligne de champ ?",
+            "options": [
+                "Il est nul.",
+                "Il est maximal.",
+                "Il dépend du chemin.",
+                "Il ne peut pas être calculé."
+            ],
+            "correct": 1,
+            "explication": "Le déplacement le long d'une ligne de champ (direction du champ) donne un travail maximal en valeur absolue, car le champ est colinéaire au déplacement."
+        }
+    ]
+}

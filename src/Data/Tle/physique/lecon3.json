@@ -1,0 +1,396 @@
+{
+    "metadata": {
+        "unite": "Physique",
+        "niveau": "Terminale CDE",
+        "lecon": "Leçon 3",
+        "titre": "Forces et champs gravitationnels",
+        "description": "Évaluation approfondie sur la loi de Newton, les forces gravitationnelles, le champ de gravitation, le champ de pesanteur et les approximations aux basses altitudes."
+    },
+    "questions": [
+        {
+            "question": "En quelle année Isaac Newton a-t-il découvert la propriété d'attraction mutuelle (gravitation) à partir du mouvement des planètes ?",
+            "options": [
+                "1666",
+                "1684",
+                "1905",
+                "1789"
+            ],
+            "correct": 0,
+            "explication": "Le cours mentionne que la propriété de gravitation fut découverte par I. Newton en 1666 à partir du mouvement des planètes (et elle a été formulée plus tard en 1684)."
+        },
+        {
+            "question": "Quelle est l'expression scalaire correcte de l'intensité de la force d'attraction gravitationnelle entre deux masses $m_{A}$ et $m_{B}$ distantes de $AB$ ?",
+            "options": [
+                "$F = \\epsilon \\frac{m_{A} \\cdot m_{B}}{AB}$",
+                "$F = \\epsilon \\frac{m_{A} \\cdot m_{B}}{AB^{2}}$",
+                "$F = \\epsilon \\frac{m_{A} + m_{B}}{AB^{2}}$",
+                "$F = \\epsilon (m_{A} \\cdot m_{B}) \\cdot AB^{2}$"
+            ],
+            "correct": 1,
+            "explication": "D'après la loi de Newton, l'intensité de la force est proportionnelle au produit des masses et inversement proportionnelle au carré de la distance qui les sépare : $F_{A/B} = F_{B/A} = \\epsilon \\frac{m_{A} \\cdot m_{B}}{AB^{2}}$."
+        },
+        {
+            "question": "Quelle est la valeur et l'unité de la constante de gravitation universelle $\\epsilon$ dans le Système International ?",
+            "options": [
+                "$6,67 \\times 10^{-11} \\text{ N.m.kg}^{-1}$",
+                "$6,67 \\times 10^{-11} \\text{ N.m}^{2}\\text{.kg}^{-2}$",
+                "$9,81 \\text{ m.s}^{-2}$",
+                "$6,02 \\times 10^{23} \\text{ mol}^{-1}$"
+            ],
+            "correct": 1,
+            "explication": "Le cours précise que la constante de gravitation universelle $\\epsilon$ a pour valeur $6,67 \\times 10^{-11} \\text{ N.m}^{2}\\text{.kg}^{-2}$."
+        },
+        {
+            "question": "Comment sont orientées les forces d'attraction gravitationnelle $\\vec{F}_{A/B}$ et $\\vec{F}_{B/A}$ s'exerçant entre deux objets A et B ?",
+            "options": [
+                "Elles ont des directions perpendiculaires.",
+                "Elles ont la même direction, le même sens et la même intensité.",
+                "Elles ont la même direction, des sens opposés et la même intensité.",
+                "Elles ont des directions opposées mais des intensités différentes."
+            ],
+            "correct": 2,
+            "explication": "Selon le principe des actions réciproques de Newton, les deux forces ont la même direction (la droite AB), des sens opposés et la même intensité."
+        },
+        {
+            "question": "Si $\\vec{u}$ est un vecteur unitaire porté par la droite (AB) et orienté de A vers B, quelle est l'expression vectorielle de la force $\\vec{F}_{B/A}$ exercée par B sur A ?",
+            "options": [
+                "$\\vec{F}_{B/A} = \\epsilon \\frac{m_{A} \\cdot m_{B}}{AB^{2}} \\vec{u}$",
+                "$\\vec{F}_{B/A} = -\\epsilon \\frac{m_{A} \\cdot m_{B}}{AB^{2}} \\vec{u}$",
+                "$\\vec{F}_{B/A} = \\epsilon \\frac{m_{A} \\cdot m_{B}}{AB} \\vec{u}$",
+                "$\\vec{F}_{B/A} = -\\epsilon \\frac{m_{A} + m_{B}}{AB^{2}} \\vec{u}$"
+            ],
+            "correct": 0,
+            "explication": "Le corps B attire le corps A vers lui, donc la force est dans le sens de A vers B (même sens que $\\vec{u}$). Le cours donne explicitement : $\\vec{F}_{B/A} = \\epsilon \\frac{m_{A} \\cdot m_{B}}{AB^{2}} \\vec{u}$."
+        },
+        {
+            "question": "Pour pouvoir appliquer la loi de Newton de manière simple à des corps non ponctuels, quelle condition ces corps doivent-ils remplir selon le cours ?",
+            "options": [
+                "Ils doivent être au repos absolu.",
+                "Ils doivent être sphériques et homogènes.",
+                "Ils doivent avoir exactement la même masse.",
+                "Ils doivent être de forme cubique parfaite."
+            ],
+            "correct": 1,
+            "explication": "Le cours stipule : \"Pour des corps non ponctuels, mais sphériques et homogènes, on supposera que leurs masses sont centrées en leur centre de gravité.\""
+        },
+        {
+            "question": "Dans quel cas un objet de grande dimension (non ponctuel) peut-il être considéré comme ponctuel dans les calculs de gravitation ?",
+            "options": [
+                "S'il est gazeux ou liquide.",
+                "Si la distance à laquelle il agit est très grande par rapport à ses propres dimensions.",
+                "S'il se déplace à une vitesse proche de celle de la lumière.",
+                "S'il se trouve exclusivement dans le vide spatial."
+            ],
+            "correct": 1,
+            "explication": "Le cours précise que : \"Tout corps agissant à une distance très grande par rapport à ses propres dimensions, peut être considéré comme ponctuel.\""
+        },
+        {
+            "question": "Comment évolue l'intensité de l'attraction gravitationnelle lorsque la distance entre deux corps augmente ?",
+            "options": [
+                "Elle augmente proportionnellement à la distance.",
+                "Elle reste constante quel que soit l'éloignement.",
+                "Elle devient nulle de manière instantanée après 100 km.",
+                "Elle devient plus faible."
+            ],
+            "correct": 3,
+            "explication": "La force est inversement proportionnelle au carré de la distance. Le cours indique clairement : \"Plus la distance entre les corps est grande, plus l'attraction est faible.\""
+        },
+        {
+            "question": "D'après la loi de Newton, si la Terre attire la Lune avec une force $\\vec{F}_{T/L}$, que peut-on dire de la force $\\vec{F}_{L/T}$ exercée par la Lune sur la Terre ?",
+            "options": [
+                "Elle est beaucoup plus faible car la Lune est plus petite.",
+                "Elle est totalement nulle.",
+                "Elle a la même intensité, la même direction mais un sens opposé.",
+                "Elle est perpendiculaire à l'orbite lunaire."
+            ],
+            "correct": 2,
+            "explication": "C'est l'essence même de la loi de Newton : les deux corps s'attirent mutuellement avec des forces d'intensités rigoureusement égales et de sens opposés."
+        },
+        {
+            "question": "Dans l'exemple 1.1 du cours, quel est le rapport approximatif des forces d'attraction exercées sur un homme de $80\\text{ kg}$ par Jupiter par rapport à Mars à leurs surfaces respectives ?",
+            "options": [
+                "Jupiter exerce une force 2 fois plus grande.",
+                "Jupiter exerce une force environ 6 fois plus grande.",
+                "Mars exerce une force plus grande que Jupiter.",
+                "Les forces sont parfaitement identiques."
+            ],
+            "correct": 1,
+            "explication": "L'application numérique du cours conclut que $\\frac{F_{1}}{F_{2}} = 5,9 \\approx 6$, ce qui implique que $F_{1} = 6F_{2}$ (Jupiter attire environ 6 fois plus que Mars à la surface)."
+        },
+        {
+            "question": "Dans l'exemple 1.2, quelle est la masse du proton ($M_{p}$) utilisée pour le calcul de l'attraction gravitationnelle dans l'atome d'hydrogène ?",
+            "options": [
+                "$9,11 \\times 10^{-31}\\text{ kg}$",
+                "$1,67 \\times 10^{-27}\\text{ kg}$",
+                "$1,9 \\times 10^{27}\\text{ kg}$",
+                "$6,4 \\times 10^{23}\\text{ kg}$"
+            ],
+            "correct": 1,
+            "explication": "Les données de l'énoncé de l'exemple 1.2 précisent explicitement : \"masse du proton $M_{p} = 1,67 \\times 10^{-27}\\text{ kg}$\"."
+        },
+        {
+            "question": "Qu'est-ce que le champ gravitationnel $\\vec{G}$ selon la définition exacte du cours ?",
+            "options": [
+                "Une force de contact direct entre deux masses planétaires.",
+                "L'énergie potentielle accumulée par un corps en chute libre.",
+                "Une propriété de tout espace à l'intérieur duquel tout corps est soumis à une force de gravitation.",
+                "La vitesse maximale qu'un corps peut atteindre dans le vide."
+            ],
+            "correct": 2,
+            "explication": "La définition formelle du cours est : \"Le champ gravitationnel noté $\\vec{G}$, est une propriété de tout espace à l'intérieur duquel tout corps est soumis à une force de gravitation.\""
+        },
+        {
+            "question": "Quelle est l'expression du vecteur champ de gravitation $\\vec{G}_{M}$ créé par une masse $m$ placée en $O$, en un point $M$ distant de $r$ ?",
+            "options": [
+                "$\\vec{G}_{M} = \\epsilon \\frac{m}{r^{2}} \\vec{u}_{OM}$",
+                "$\\vec{G}_{M} = -\\epsilon \\frac{m}{r^{2}} \\vec{u}_{OM}$",
+                "$\\vec{G}_{M} = \\epsilon \\frac{m^{2}}{r} \\vec{u}_{OM}$",
+                "$\\vec{G}_{M} = -\\epsilon \\frac{m}{r} \\vec{u}_{OM}$"
+            ],
+            "correct": 1,
+            "explication": "Le cours stipule que $\\vec{G}_{M} = -\\epsilon \\frac{m}{r^{2}} \\vec{u}_{OM}$. Le signe négatif indique que le champ est dirigé vers la source $m$ en $O$ (le sens opposé à $\\vec{u}_{OM}$)."
+        },
+        {
+            "question": "Comment qualifie-t-on la direction du vecteur champ de gravitation $\\vec{G}$ par rapport à la masse source qui le crée ?",
+            "options": [
+                "Il est centrifuge (il fuit la source).",
+                "Il est tangentiel aux lignes de champ.",
+                "Il est centripète (toujours dirigé vers la source du champ).",
+                "Il est strictement perpendiculaire à la source."
+            ],
+            "correct": 2,
+            "explication": "Le cours précise en remarque : \"Le vecteur $\\vec{G}$ est toujours dirigé vers la source du champ : il est centripète.\""
+        },
+        {
+            "question": "D'après la relation liant la force et le champ gravitationnel, si un corps de masse $m_{A}$ est placé dans un champ $\\vec{G}$, quelle force subit-il ?",
+            "options": [
+                "$\\vec{F} = \\frac{\\vec{G}}{m_{A}}$",
+                "$\\vec{F} = m_{A} \\cdot \\vec{G}$",
+                "$\\vec{F} = m_{A}^{2} \\cdot \\vec{G}$",
+                "$\\vec{F} = \\epsilon \\cdot m_{A} \\cdot \\vec{G}$"
+            ],
+            "correct": 1,
+            "explication": "Le champ gravitationnel est défini comme le rapport de la force sur la masse test. Par conséquent, $\\vec{F}_{A/B} = m_{A} \\cdot \\vec{G}$."
+        },
+        {
+            "question": "Soit un point $P$ situé à une distance $r = OP$ du centre de la Terre (de masse $m_{T}$). Quelle est l'expression du champ gravitationnel terrestre $\\vec{G}_{P}$ en ce point ?",
+            "options": [
+                "$\\vec{G}_{P} = \\epsilon \\frac{m_{T}}{r^{2}} \\vec{u}_{OP}$",
+                "$\\vec{G}_{P} = -\\epsilon \\frac{m_{T}}{r^{2}} \\vec{u}_{OP}$",
+                "$\\vec{G}_{P} = -\\epsilon \\frac{m_{T}}{r} \\vec{u}_{OP}$",
+                "$\\vec{G}_{P} = \\epsilon \\frac{m_{T}}{r^{3}} \\vec{u}_{OP}$"
+            ],
+            "correct": 1,
+            "explication": "En appliquant la formule générale à la Terre, on obtient l'équation (1.4) du cours : $\\vec{G}_{P} = -\\epsilon \\frac{m_{T}}{r^{2}} \\vec{u}_{OP}$."
+        },
+        {
+            "question": "Si un objet se trouve à une altitude $h$ au-dessus de la surface de la Terre (de rayon $R$), comment s'exprime la distance $r$ séparant l'objet du centre de la Terre ?",
+            "options": [
+                "$r = h$",
+                "$r = R - h$",
+                "$r = R + h$",
+                "$r = \\frac{h}{R}$"
+            ],
+            "correct": 2,
+            "explication": "La distance $r$ est mesurée depuis le centre de la Terre. Il faut donc additionner le rayon terrestre $R$ et l'altitude $h$, soit $r = R + h$."
+        },
+        {
+            "question": "Quelle est la valeur de l'intensité du champ gravitationnel à la surface exacte de la Terre ($h = 0$) ?",
+            "options": [
+                "$G_{0} = \\epsilon \\frac{m_{T}}{R^{2}}$",
+                "$G_{0} = \\epsilon \\frac{m_{T}}{(R+h)^{2}}$",
+                "$G_{0} = \\epsilon \\frac{m_{T}}{R}$",
+                "$G_{0} = \\epsilon \\cdot m_{T} \\cdot R^{2}$"
+            ],
+            "correct": 0,
+            "explication": "À la surface, l'altitude $h = 0$, donc la distance au centre est $R$. La formule de l'intensité (équation 1.6) devient : $G_{0} = \\epsilon \\frac{m_{T}}{R^{2}}$."
+        },
+        {
+            "question": "Quelle relation permet de calculer l'intensité du champ de gravitation à l'altitude $h$ ($G_{h}$) à partir de celle à la surface ($G_{0}$) ?",
+            "options": [
+                "$G_{h} = G_{0} \\frac{R}{R+h}$",
+                "$G_{h} = G_{0} \\frac{(R+h)^{2}}{R^{2}}$",
+                "$G_{h} = G_{0} \\frac{R^{2}}{(R+h)^{2}}$",
+                "$G_{h} = G_{0} (R+h)^{2}$"
+            ],
+            "correct": 2,
+            "explication": "En faisant le rapport $\\frac{G_{h}}{G_{0}}$, on démontre la formule (1.7) du cours : $G_{h} = G_{0} \\cdot \\frac{R^{2}}{(R+h)^{2}}$."
+        },
+        {
+            "question": "L'intensité du champ de gravitation $G_{h} = G_{0} \\left(\\frac{R}{R+h}\\right)^{2}$ démontre mathématiquement que le champ de gravitation :",
+            "options": [
+                "Augmente avec l'altitude.",
+                "Diminue lorsque l'altitude augmente.",
+                "Reste rigoureusement constant quelle que soit l'altitude.",
+                "Ne dépend que de la masse de l'objet en chute."
+            ],
+            "correct": 1,
+            "explication": "Le terme $(R+h)$ se trouve au dénominateur. Plus l'altitude $h$ augmente, plus le dénominateur est grand, et donc plus la fraction et le champ $G_{h}$ diminuent."
+        },
+        {
+            "question": "Comment se présentent visuellement les lignes de champ gravitationnel autour d'un astre sphérique comme la Terre ?",
+            "options": [
+                "Ce sont des cercles concentriques autour de l'astre.",
+                "Ce sont des lignes parallèles entre elles.",
+                "Ce sont des droites passant par le centre du corps qui crée le champ.",
+                "Ce sont des ellipses."
+            ],
+            "correct": 2,
+            "explication": "Le cours définit les lignes de champ gravitationnel comme \"des droites passant par le centre du corps qui crée le champ\". Elles sont toutes dirigées vers ce centre."
+        },
+        {
+            "question": "Quelle relation relie les lignes de champ gravitationnel et le vecteur champ $\\vec{G}$ ?",
+            "options": [
+                "Elles lui sont toujours perpendiculaires.",
+                "Elles constituent le support (la direction) du vecteur $\\vec{G}$.",
+                "Elles indiquent une zone où $\\vec{G}$ est nul.",
+                "Elles sont opposées à la force de gravitation."
+            ],
+            "correct": 1,
+            "explication": "Le cours précise que les lignes de champ \"constituent le support de $\\vec{G}$\", ce qui signifie que le vecteur $\\vec{G}$ est couché (tangent) sur ces lignes."
+        },
+        {
+            "question": "Comment définit-on le vecteur champ de pesanteur $\\vec{g}_{h}$ en un point d'altitude $h$ par rapport au vecteur poids $\\vec{P}_{h}$ et à la masse $m$ de l'objet ?",
+            "options": [
+                "$\\vec{g}_{h} = m \\cdot \\vec{P}_{h}$",
+                "$\\vec{g}_{h} = \\frac{m}{\\vec{P}_{h}}$",
+                "$\\vec{g}_{h} = \\frac{\\vec{P}_{h}}{m}$",
+                "$\\vec{g}_{h} = \\vec{P}_{h} - m$"
+            ],
+            "correct": 2,
+            "explication": "La définition classique du champ de pesanteur (qui dérive de $P = m \\cdot g$) est donnée par l'équation 1.8 : $\\vec{g}_{h} = \\frac{\\vec{P}_{h}}{m}$."
+        },
+        {
+            "question": "Sous quelle condition stricte peut-on écrire que le champ de pesanteur $\\vec{g}_{h}$ est approximativement égal au champ gravitationnel $\\vec{G}_{h}$ ?",
+            "options": [
+                "En négligeant l'effet de la Lune sur les marées.",
+                "En négligeant l'effet de rotation de la Terre autour d'elle-même.",
+                "En se plaçant exactement à l'équateur.",
+                "Uniquement si l'objet est dans le vide spatial."
+            ],
+            "correct": 1,
+            "explication": "Le cours explique : \"Si nous négligeons l'effet de rotation de la Terre autour d'elle-même, alors, $\\vec{g}_{h} \\approx \\vec{G}_{h}$\"."
+        },
+        {
+            "question": "Que signifie l'affirmation \"le champ $\\vec{g}_{h}$ est uniforme\" dans un domaine spécifique de l'espace ?",
+            "options": [
+                "Le champ est constant uniquement en module.",
+                "Le champ est constant en direction, en sens et en module (intensité) en tout point du domaine.",
+                "Le champ varie de manière linéaire et prévisible avec l'altitude.",
+                "Le champ est totalement nul dans tout l'espace."
+            ],
+            "correct": 1,
+            "explication": "La définition d'un champ vectoriel uniforme exige que le vecteur soit identique partout. Le cours précise : \"constant en direction, en sens et en module\"."
+        },
+        {
+            "question": "Pour simplifier les calculs à basses altitudes ($h \\ll R$), quelle approximation mathématique (développement limité à l'ordre 1) est utilisée dans le cours ?",
+            "options": [
+                "$\\sin(x) \\approx x$",
+                "$(1+x)^{n} \\approx 1+nx$",
+                "$e^{x} \\approx 1+x$",
+                "$\\ln(1+x) \\approx x$"
+            ],
+            "correct": 1,
+            "explication": "Le cours utilise explicitement le développement de Taylor (binomial) au premier ordre pour les petites valeurs : $(1+x)^{n} \\approx 1+nx$ (avec $x = \\frac{h}{R} \\ll 1$)."
+        },
+        {
+            "question": "En appliquant cette approximation mathématique pour les basses altitudes, quelle est l'expression simplifiée de l'intensité du champ de pesanteur $g_{h}$ ?",
+            "options": [
+                "$g_{h} = g_{0} \\left(1 + \\frac{h}{R}\\right)$",
+                "$g_{h} = g_{0} \\left(1 - \\frac{h}{R}\\right)$",
+                "$g_{h} = g_{0} \\left(1 - \\frac{2h}{R}\\right)$",
+                "$g_{h} = g_{0} \\left(1 + \\frac{2h}{R}\\right)$"
+            ],
+            "correct": 2,
+            "explication": "En utilisant $(1 + \\frac{h}{R})^{-2} \\approx 1 - 2\\frac{h}{R}$, on obtient la formule approchée finale (1.10) du cours : $g_{h} = g_{0} \\left(1 - \\frac{2h}{R}\\right)$."
+        },
+        {
+            "question": "Quelle est la formule de l'incertitude absolue $\\Delta g_{h}$ commise en remplaçant la formule exacte par cette formule approchée ?",
+            "options": [
+                "$\\Delta g_{h} = \\frac{g_{0} \\cdot h}{R}$",
+                "$\\Delta g_{h} = 2 \\frac{g_{0} \\cdot h}{R}$",
+                "$\\Delta g_{h} = g_{0} - 2h$",
+                "$\\Delta g_{h} = \\frac{h}{2 R}$"
+            ],
+            "correct": 1,
+            "explication": "L'incertitude absolue est donnée par l'équation (1.11) : $\\Delta g_{h} = |g_{0} - g_{h}| = 2 \\frac{g_{0} \\cdot h}{R}$."
+        },
+        {
+            "question": "Comment s'exprime l'incertitude relative en précision $I_{R}(g_{h})$ (qui permet souvent de donner un pourcentage d'erreur) pour cette même approximation ?",
+            "options": [
+                "$I_{R}(g_{h}) = \\frac{h}{R}$",
+                "$I_{R}(g_{h}) = 2 \\frac{h}{R}$",
+                "$I_{R}(g_{h}) = \\frac{\\Delta g_{h}}{h}$",
+                "$I_{R}(g_{h}) = \\frac{R}{2h}$"
+            ],
+            "correct": 1,
+            "explication": "L'incertitude relative se calcule en divisant l'incertitude absolue par la valeur de référence $g_{0}$, ce qui donne l'équation (1.12) : $I_{R}(g_{h}) = \\frac{\\Delta g_{h}}{g_{0}} = 2 \\frac{h}{R}$."
+        },
+        {
+            "question": "Selon l'activité d'intégration du cours, pourquoi les astronautes sautillent-ils facilement sur la Lune avec de lourds équipements, contrairement à sur Terre ?",
+            "options": [
+                "Parce que la Lune n'a pas d'atmosphère pour les freiner.",
+                "Parce que leur masse intrinsèque diminue lorsqu'ils quittent la Terre.",
+                "Parce qu'ils sont soumis à un champ gravitationnel lunaire beaucoup plus faible que celui de la Terre.",
+                "Parce que la Lune tourne plus vite sur elle-même."
+            ],
+            "correct": 2,
+            "explication": "La différence de comportement s'explique par la différence de champs de pesanteur. Le champ gravitationnel de la Lune étant environ 6 fois plus faible que celui de la Terre, leur poids (force d'attraction) est très réduit."
+        },
+        {
+            "question": "L'intensité de la force gravitationnelle dépend-elle du milieu (air, eau, vide) séparant les deux masses ?",
+            "options": [
+                "Oui, elle dépend de la densité du milieu.",
+                "Non, la formule $F = \\epsilon \\frac{m_{A} \\cdot m_{B}}{AB^{2}}$ montre qu'elle ne dépend que des masses et de la distance géométrique.",
+                "Oui, elle est totalement annulée dans l'eau.",
+                "Oui, elle est modifiée si on traverse un champ magnétique."
+            ],
+            "correct": 1,
+            "explication": "La constante universelle $\\epsilon$ et les variables de la formule ($m$, $d$) ne font aucune référence au milieu. La gravitation est universelle et traverse tous les milieux sans être modifiée."
+        },
+        {
+            "question": "Si l'on double la distance $AB$ séparant deux corps célestes, comment évolue l'intensité de la force d'attraction gravitationnelle entre eux ?",
+            "options": [
+                "Elle est divisée par 2.",
+                "Elle est multipliée par 2.",
+                "Elle est divisée par 4.",
+                "Elle reste exactement la même."
+            ],
+            "correct": 2,
+            "explication": "La force est inversement proportionnelle au *carré* de la distance ($d^{2}$). Si la distance est multipliée par 2, le dénominateur est multiplié par $2^{2} = 4$. La force est donc divisée par 4."
+        },
+        {
+            "question": "Le cours précise que les forces d'attraction gravitationnelle sont des forces \"à distance\". Qu'est-ce que cela implique physiquement ?",
+            "options": [
+                "Qu'elles ne s'exercent qu'à partir d'un million de kilomètres de distance.",
+                "Qu'elles nécessitent un fluide conducteur ou un contact matériel pour se propager.",
+                "Qu'il n'y a pas besoin de contact matériel (physique) entre les corps pour que la force s'exerce.",
+                "Qu'elles deviennent des forces de répulsion à très courte distance."
+            ],
+            "correct": 2,
+            "explication": "Une force à distance est une force capable d'agir à travers le vide spatial, sans qu'aucun contact matériel direct ou lien physique ne soit nécessaire entre les deux corps."
+        },
+        {
+            "question": "Si on considère un objet au point $M$ et la masse source du champ en $O$, que représente mathématiquement le vecteur $\\vec{u}_{OM}$ dans la formule $\\vec{G}_{M} = -\\epsilon \\frac{m}{r^{2}} \\vec{u}_{OM}$ ?",
+            "options": [
+                "Le vecteur de vitesse de chute de l'objet.",
+                "Un vecteur unitaire (de norme 1) dirigé du point $M$ vers l'origine $O$.",
+                "Un vecteur unitaire (de norme 1) dirigé de l'origine $O$ vers le point $M$.",
+                "Le vecteur accélération de la pesanteur à l'équateur."
+            ],
+            "correct": 2,
+            "explication": "Par convention de notation en mathématiques et physique, le vecteur $\\vec{u}_{OM}$ est un vecteur unitaire dirigé du premier point ($O$) vers le deuxième point ($M$)."
+        },
+        {
+            "question": "Dans l'équation simplifiée $g_{h} = g_{0} \\left(1 - \\frac{2h}{R}\\right)$, que représente la constante géométrique $R$ ?",
+            "options": [
+                "La distance moyenne entre la Terre et le Soleil.",
+                "Le rayon de l'orbite de la Lune.",
+                "L'altitude de l'objet en chute libre.",
+                "Le rayon de la Terre."
+            ],
+            "correct": 3,
+            "explication": "Dans toutes les démonstrations de ce chapitre pour le champ de pesanteur terrestre, $R$ est la constante représentant le rayon de la Terre."
+        }
+    ]
+}

@@ -1,0 +1,341 @@
+{
+    "metadata": {
+        "unite": "Chimie Organique",
+        "niveau": "Terminale C-D",
+        "lecon": "Leçon 5",
+        "titre": "La Stéréochimie",
+        "description": "Évaluation complète sur la stéréochimie : isomérie de constitution, stéréo-isomérie (conformation et configuration), diastéréoisomérie, énantiomérie, et applications au pent-3-én-2-ol."
+    },
+    "questions": [
+        {
+            "question": "D'après le cours, que signifie le terme « stéréochimie » ?",
+            "options": [
+                "L'étude des différentes fonctions chimiques d'une molécule.",
+                "L'étude de la structure spatiale des atomes d'une molécule.",
+                "L'étude des réactions chimiques en solution.",
+                "L'étude des chaînes carbonées linéaires."
+            ],
+            "correct": 1,
+            "explication": "La stéréochimie est définie comme la partie de la chimie qui étudie la structure spatiale des atomes d'une molécule, c'est-à-dire sa géométrie."
+        },
+        {
+            "question": "Deux molécules ayant la même formule brute mais des formules semi-développées planes différentes sont appelées :",
+            "options": [
+                "Des stéréo-isomères.",
+                "Des conformères.",
+                "Des isomères.",
+                "Des tautomères."
+            ],
+            "correct": 2,
+            "explication": "Les isomères sont des molécules ayant la même formule brute mais des formules développées ou semi-développées différentes."
+        },
+        {
+            "question": "Quel type d'isomérie est illustré par les composés but-1-ène ($CH_2=CH-CH_2-CH_3$) et but-2-ène ($CH_3-CH=CH-CH_3$) ?",
+            "options": [
+                "Isomérie de fonction.",
+                "Isomérie de chaîne.",
+                "Isomérie de position.",
+                "Isomérie de configuration."
+            ],
+            "correct": 2,
+            "explication": "Ces deux composés ont la même chaîne carbonée (4 carbones) et la même fonction (alcène) mais la double liaison est en position 1 pour l'un et en position 2 pour l'autre : c'est une isomérie de position."
+        },
+        {
+            "question": "Les isomères de chaîne sont des composés qui :",
+            "options": [
+                "Diffèrent par la position du groupe fonctionnel.",
+                "Diffèrent par l'enchaînement des atomes de carbone.",
+                "Diffèrent par la nature du groupe fonctionnel.",
+                "Ont la même formule développée plane mais une disposition spatiale différente."
+            ],
+            "correct": 1,
+            "explication": "L'isomérie de chaîne correspond à des composés ayant la même fonction chimique mais un squelette carboné différent (enchaînement des atomes de carbone)."
+        },
+        {
+            "question": "À la formule brute $C_2H_6O$, on trouve l'éthanol ($CH_3CH_2OH$) et le méthoxyméthane ($CH_3OCH_3$). Ces deux composés sont des isomères :",
+            "options": [
+                "De position.",
+                "De chaîne.",
+                "De fonction.",
+                "De conformation."
+            ],
+            "correct": 2,
+            "explication": "Ils diffèrent par la nature du groupe fonctionnel (alcool pour l'un, éther-oxyde pour l'autre) : c'est une isomérie de fonction."
+        },
+        {
+            "question": "Quelle est la définition correcte des stéréo-isomères ?",
+            "options": [
+                "Des isomères ayant la même formule brute mais des formules semi-développées différentes.",
+                "Des isomères qui ne diffèrent que par la disposition spatiale de leurs atomes.",
+                "Des composés ayant des masses molaires différentes.",
+                "Des composés ayant des chaînes carbonées différentes."
+            ],
+            "correct": 1,
+            "explication": "Les stéréo-isomères sont des isomères dont la différence réside uniquement dans l'arrangement spatial des atomes, la connectivité étant identique."
+        },
+        {
+            "question": "Quel phénomène est à l'origine des stéréo-isomères de conformation ?",
+            "options": [
+                "La présence d'une double liaison.",
+                "La présence d'un carbone asymétrique.",
+                "La rotation autour des liaisons simples $C-C$.",
+                "La délocalisation électronique."
+            ],
+            "correct": 2,
+            "explication": "Les conformères résultent de la rotation autour des liaisons simples carbone-carbone, donnant différentes dispositions spatiales."
+        },
+        {
+            "question": "Parmi les représentations suivantes, laquelle correspond à la conformation la plus stable de l'éthane ?",
+            "options": [
+                "La conformation éclipsée.",
+                "La conformation décalée.",
+                "La conformation chaise.",
+                "La conformation bateau."
+            ],
+            "correct": 1,
+            "explication": "La conformation décalée de l'éthane est plus stable que la conformation éclipsée car elle minimise les interactions électroniques répulsives."
+        },
+        {
+            "question": "Dans le cyclohexane, les deux principales conformations sont :",
+            "options": [
+                "Éclipsée et décalée.",
+                "Cis et trans.",
+                "Chaise et bateau.",
+                "Z et E."
+            ],
+            "correct": 2,
+            "explication": "Le cyclohexane adopte principalement les conformations chaise (la plus stable) et bateau."
+        },
+        {
+            "question": "L'isomérie de configuration $Z/E$ se rencontre dans les composés éthyléniques de forme générale $AHC=CHB$ à condition que :",
+            "options": [
+                "$A=H$ et $B=H$.",
+                "$A$ et $B$ soient différents de $H$.",
+                "$A=H$ et $B \\neq H$.",
+                "$A \\neq H$ et $B \\neq H$."
+            ],
+            "correct": 3,
+            "explication": "Pour qu'il y ait isomérie Z/E, il faut que les deux carbones de la double liaison portent chacun deux substituants différents : $A \\neq H$ et $B \\neq H$."
+        },
+        {
+            "question": "Dans la nomenclature $Z/E$, l'isomère $Z$ (Zusammen) correspond à la configuration où :",
+            "options": [
+                "Les deux substituants de plus haut numéro atomique sont du même côté de la double liaison.",
+                "Les deux substituants les plus volumineux sont opposés.",
+                "Les substituants $A$ et $B$ sont du même côté de la double liaison.",
+                "Les substituants $A$ et $B$ sont de part et d'autre de la double liaison."
+            ],
+            "correct": 2,
+            "explication": "La notation Z (Zusammen = ensemble) indique que les deux groupements les plus prioritaires (ou dans le cours, A et B) sont du même côté de la double liaison."
+        },
+        {
+            "question": "Qu'est-ce qu'un carbone asymétrique (carbone chiral) ?",
+            "options": [
+                "Un atome de carbone lié à quatre substituants identiques.",
+                "Un atome de carbone sp².",
+                "Un atome de carbone tétraédrique lié à quatre substituants différents.",
+                "Un atome de carbone impliqué dans une double liaison."
+            ],
+            "correct": 2,
+            "explication": "Un carbone asymétrique (ou chiral) est un atome de carbone tétraédrique portant quatre substituants différents. Il confère à la molécule une activité optique."
+        },
+        {
+            "question": "Deux énantiomères sont :",
+            "options": [
+                "Des images l'une de l'autre dans un miroir et superposables.",
+                "Des images l'une de l'autre dans un miroir et non superposables.",
+                "Des isomères de configuration non images miroir.",
+                "Des conformères."
+            ],
+            "correct": 1,
+            "explication": "Les énantiomères sont des stéréo-isomères qui sont l'image l'un de l'autre dans un miroir plan et qui ne sont pas superposables."
+        },
+        {
+            "question": "Le butan-2-ol ($CH_3-CH(OH)-CH_2-CH_3$) possède combien de configurations différentes ?",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "correct": 1,
+            "explication": "Le butan-2-ol possède un seul carbone asymétrique, donc le nombre de configurations est $2^1 = 2$ (deux énantiomères)."
+        },
+        {
+            "question": "Selon la formule $N = 2^n$, que représente $n$ dans le calcul du nombre de configurations d'une molécule ?",
+            "options": [
+                "Le nombre d'atomes de carbone.",
+                "Le nombre de liaisons doubles.",
+                "Le nombre d'atomes de carbone asymétrique et/ou de doubles liaisons conférant l'isomérie $Z/E$.",
+                "Le nombre de stéréo-isomères."
+            ],
+            "correct": 2,
+            "explication": "$n$ est le nombre total de centres stéréogènes, c'est-à-dire la somme des carbones asymétriques et des doubles liaisons pouvant donner une isomérie Z/E."
+        },
+        {
+            "question": "La molécule de pent-3-én-2-ol ($CH_3-CH(OH)-CH=CH-CH_3$) possède combien de configurations stéréoisomères ?",
+            "options": [
+                "2",
+                "3",
+                "4",
+                "6"
+            ],
+            "correct": 2,
+            "explication": "Elle possède un carbone asymétrique (le carbone 2) et une double liaison (entre C3 et C4) pouvant donner une isomérie Z/E. Donc $n=2$ et $N=2^2=4$ configurations."
+        },
+        {
+            "question": "Dans le pent-3-én-2-ol, quels couples de stéréo-isomères sont des énantiomères ?",
+            "options": [
+                "Ceux qui diffèrent par la configuration de la double liaison.",
+                "Ceux qui sont images l'un de l'autre dans un miroir et non superposables.",
+                "Tous les couples possibles.",
+                "Ceux qui ont la même configuration au niveau de la double liaison mais une configuration opposée au carbone asymétrique."
+            ],
+            "correct": 3,
+            "explication": "Deux molécules qui ont la même configuration Z/E (même côté de la double liaison) mais des configurations opposées au carbone asymétrique sont des énantiomères."
+        },
+        {
+            "question": "Les diastéréo-isomères sont définis comme :",
+            "options": [
+                "Des stéréo-isomères images miroir.",
+                "Des stéréo-isomères de configuration non énantiomères.",
+                "Des isomères de constitution.",
+                "Des conformères."
+            ],
+            "correct": 1,
+            "explication": "Les diastéréo-isomères sont des stéréo-isomères de configuration qui ne sont pas des images miroir l'un de l'autre (non énantiomères)."
+        },
+        {
+            "question": "Parmi les couples suivants, lequel est un couple de diastéréo-isomères dans le cas du pent-3-én-2-ol ?",
+            "options": [
+                "Deux énantiomères.",
+                "L'isomère (2R,3Z) et l'isomère (2S,3E).",
+                "L'isomère (2R,3Z) et l'isomère (2S,3Z).",
+                "L'isomère (2R,3Z) et l'isomère (2R,3E)."
+            ],
+            "correct": 1,
+            "explication": "Les diastéréo-isomères diffèrent par la configuration de la double liaison (Z/E) et/ou par la configuration du carbone asymétrique mais ne sont pas images miroir. Les couples (2R,3Z) et (2S,3E) ou (2R,3Z) et (2R,3E) sont diastéréo-isomères."
+        },
+        {
+            "question": "Quelle est la représentation de Cram utilisée pour ?",
+            "options": [
+                "Représenter les conformations.",
+                "Représenter en perspective la disposition spatiale des substituants autour d'un carbone asymétrique.",
+                "Représenter les formules brutes.",
+                "Représenter les spectres RMN."
+            ],
+            "correct": 1,
+            "explication": "La représentation de Cram (en perspective) permet de visualiser l'arrangement spatial des substituants autour d'un carbone asymétrique, avec des traits pleins, en pointillés et en forme de coin."
+        },
+        {
+            "question": "Dans la formule $CH_3-CH(OH)-CH=CH-CH_3$, combien d'atomes de carbone sont asymétriques ?",
+            "options": [
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            "correct": 1,
+            "explication": "Seul le carbone portant le groupe OH (C2) est lié à quatre substituants différents : $CH_3-$, $H-$, $OH-$, et $-CH=CH-CH_3$. Les autres carbones ne sont pas asymétriques."
+        },
+        {
+            "question": "Quel est le principal facteur qui différencie les isomères Z et E ?",
+            "options": [
+                "Leur polarité.",
+                "La disposition spatiale des substituants autour de la double liaison.",
+                "Leur solubilité dans l'eau.",
+                "Leur masse molaire."
+            ],
+            "correct": 1,
+            "explication": "Les isomères Z et E diffèrent uniquement par la disposition spatiale des substituants de part et d'autre de la double liaison (côté opposé pour E, même côté pour Z)."
+        },
+        {
+            "question": "Une molécule chirale est caractérisée par :",
+            "options": [
+                "La présence d'un plan de symétrie.",
+                "La non-superposabilité avec son image dans un miroir.",
+                "L'absence de carbone asymétrique.",
+                "Une conformation éclipsée stable."
+            ],
+            "correct": 1,
+            "explication": "Une molécule chirale n'est pas superposable à son image miroir. Elle possède généralement un centre asymétrique et n'a pas de plan de symétrie."
+        },
+        {
+            "question": "Quel type d'isomérie existe entre le pentane et le 2-méthylbutane ?",
+            "options": [
+                "Isomérie de position.",
+                "Isomérie de fonction.",
+                "Isomérie de chaîne.",
+                "Isomérie de configuration."
+            ],
+            "correct": 2,
+            "explication": "Ces deux composés ont la même formule brute $C_5H_{12}$ mais un squelette carboné différent (linéaire vs ramifié) : c'est une isomérie de chaîne."
+        },
+        {
+            "question": "La formule $C_3H_6O$ peut correspondre à un aldéhyde (propanal) et une cétone (propanone). Ces deux composés sont :",
+            "options": [
+                "Des isomères de position.",
+                "Des isomères de chaîne.",
+                "Des isomères de fonction.",
+                "Des stéréo-isomères."
+            ],
+            "correct": 2,
+            "explication": "Ils ont des groupes fonctionnels différents (aldéhyde vs cétone) donc isomères de fonction."
+        },
+        {
+            "question": "Dans la molécule de pent-3-én-2-ol, la double liaison entre C3 et C4 confère une isomérie :",
+            "options": [
+                "De conformation.",
+                "De chaîne.",
+                "De position.",
+                "De configuration $Z/E$."
+            ],
+            "correct": 3,
+            "explication": "La présence d'une double liaison avec deux substituants différents sur chaque carbone donne lieu à une isomérie de configuration Z/E."
+        },
+        {
+            "question": "Quelle est la relation entre l'isomère (2R,3Z) et l'isomère (2R,3E) du pent-3-én-2-ol ?",
+            "options": [
+                "Ce sont des énantiomères.",
+                "Ce sont des diastéréo-isomères.",
+                "Ce sont des isomères de constitution.",
+                "Ce sont des conformères."
+            ],
+            "correct": 1,
+            "explication": "Ils ont la même configuration au carbone asymétrique (2R) mais une configuration différente de la double liaison (Z vs E). Ils ne sont pas images miroir, donc ce sont des diastéréo-isomères."
+        },
+        {
+            "question": "Combien de stéréo-isomères de configuration possède le composé $CH_3-CHCl-CH=CH-CH_3$ ?",
+            "options": [
+                "2",
+                "3",
+                "4",
+                "6"
+            ],
+            "correct": 2,
+            "explication": "Il y a un carbone asymétrique (C2) et une double liaison (C3=C4) pouvant donner Z/E, donc $2^2 = 4$ stéréo-isomères de configuration."
+        },
+        {
+            "question": "L'énantiomérie est une propriété liée à la présence d'un :",
+            "options": [
+                "Carbone asymétrique.",
+                "Double liaison.",
+                "Cycle aromatique.",
+                "Hétéroatome."
+            ],
+            "correct": 0,
+            "explication": "L'énantiomérie est généralement due à la présence d'un carbone asymétrique (centre chiral) dans la molécule."
+        },
+        {
+            "question": "Selon le cours, quel est le nombre total de configurations pour une molécule ayant deux carbones asymétriques ?",
+            "options": [
+                "2",
+                "3",
+                "4",
+                "8"
+            ],
+            "correct": 2,
+            "explication": "La formule $N = 2^n$, avec $n=2$, donne $2^2 = 4$ configurations stéréoisomères possibles."
+        }
+    ]
+}

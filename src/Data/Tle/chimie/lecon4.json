@@ -1,0 +1,341 @@
+{
+    "metadata": {
+        "unite": "Chimie Organique",
+        "niveau": "Terminale C-D",
+        "lecon": "Leçon 3",
+        "titre": "Les acides $\\alpha$-aminés",
+        "description": "Évaluation complète sur la structure, la stéréochimie, les propriétés acido-basiques et la synthèse peptidique des acides $\\alpha$-aminés."
+    },
+    "questions": [
+        {
+            "question": "Qu'est-ce qui caractérise la structure principale d'un acide $\\alpha$-aminé ?",
+            "options": [
+                "Une fonction amine et une fonction alcool sur des carbones voisins.",
+                "Une fonction amine ($-NH_{2}$) et une fonction acide carboxylique ($-COOH$) portées par le même atome de carbone.",
+                "Une chaîne carbonée contenant uniquement des liaisons doubles.",
+                "Une fonction amide primaire et un groupe hydroxyle."
+            ],
+            "correct": 1,
+            "explication": "Par définition, les acides $\\alpha$-aminés possèdent à la fois une fonction amine et une fonction acide carboxylique portées par le même atome de carbone (le carbone $\\alpha$)."
+        },
+        {
+            "question": "Quelle est la formule générale des acides $\\alpha$-aminés aliphatiques ?",
+            "options": [
+                "$C_{n}H_{2n}O_{2}$",
+                "$C_{n}H_{2n+1}NO_{2}$",
+                "$C_{n}H_{2n-1}NO_{2}$",
+                "$R-CH_{2}-NH_{2}$"
+            ],
+            "correct": 1,
+            "explication": "Le cours donne la formule générale $C_{n}H_{2n+1}NO_{2}$ ou $R-CH(NH_{2})-COOH$ pour les acides $\\alpha$-aminés aliphatiques."
+        },
+        {
+            "question": "Quel est le produit principal de la décarboxylation d'un acide $\\alpha$-aminé ?",
+            "options": [
+                "Un acide carboxylique",
+                "Un ester",
+                "Une amine primaire",
+                "Un dipeptide"
+            ],
+            "correct": 2,
+            "explication": "La décarboxylation élimine le groupe $-COOH$ (sous forme de $CO_{2}$) et conduit à une amine primaire selon l'équation : $R-CH(NH_{2})-COOH \\rightarrow R-CH_{2}-NH_{2} + CO_{2}$."
+        },
+        {
+            "question": "Quel est le nom systématique de la glycine ($H_{2}N-CH_{2}-COOH$) ?",
+            "options": [
+                "Acide 2-aminopropanoïque",
+                "Acide aminoéthanoïque",
+                "Acide 2-aminoéthanoïque",
+                "Acide méthylaminé"
+            ],
+            "correct": 2,
+            "explication": "En appliquant la règle de nomenclature (acide 2-amino + préfixe + an + oïque) sur une chaîne à 2 carbones, on obtient l'acide 2-aminoéthanoïque."
+        },
+        {
+            "question": "Quel acide $\\alpha$-aminé a pour nom systématique \"acide 2-amino-4-méthylpentanoïque\" ?",
+            "options": [
+                "La glycine",
+                "L'alanine",
+                "La valine",
+                "La kératine"
+            ],
+            "correct": 2,
+            "explication": "Le cours précise que la molécule $CH_{3}-CH(CH_{3})-CH_{2}-CH(NH_{2})-COOH$ est l'acide 2-amino-4-méthylpentanoïque, couramment appelé valine."
+        },
+        {
+            "question": "Qu'est-ce qu'un carbone asymétrique (noté $C^{*}$) ?",
+            "options": [
+                "Un atome de carbone lié à trois groupes identiques.",
+                "Un atome de carbone tétragonal lié à quatre atomes ou groupes d'atomes tous différents.",
+                "Un atome de carbone engagé dans une double liaison.",
+                "Un atome de carbone porteur d'une charge positive."
+            ],
+            "correct": 1,
+            "explication": "Un carbone asymétrique est défini comme un atome de carbone tétragonal lié à quatre atomes ou groupes d'atomes tous différents."
+        },
+        {
+            "question": "Quel est le seul acide $\\alpha$-aminé qui ne possède pas de carbone asymétrique (et n'est donc pas chiral) ?",
+            "options": [
+                "La valine",
+                "L'alanine",
+                "La glycine",
+                "L'acide butanoïque"
+            ],
+            "correct": 2,
+            "explication": "Le cours mentionne que toutes les molécules d'acides $\\alpha$-aminés sont chirales exceptée la glycine (car son carbone $\\alpha$ porte deux atomes d'hydrogène identiques)."
+        },
+        {
+            "question": "Comment définit-on la chiralité d'une molécule ?",
+            "options": [
+                "Sa capacité à se dissoudre dans l'eau.",
+                "Sa propriété de ne pas être superposable à son image dans un miroir plan.",
+                "Sa capacité à former des liaisons peptidiques.",
+                "Sa tendance à s'oxyder à l'air libre."
+            ],
+            "correct": 1,
+            "explication": "La chiralité est la propriété d'un objet ou d'une molécule de ne pas être superposable à son image dans un miroir plan."
+        },
+        {
+            "question": "Que sont des énantiomères ?",
+            "options": [
+                "Des molécules ayant la même formule brute mais des fonctions différentes.",
+                "Des isomères de configuration non superposables, image l'une de l'autre dans un miroir plan.",
+                "Des molécules chirales ayant des masses molaires différentes.",
+                "Des ions dipolaires en équilibre dans l'eau."
+            ],
+            "correct": 1,
+            "explication": "Les énantiomères sont des isomères de configuration non superposables qui sont l'image l'une de l'autre dans un miroir plan."
+        },
+        {
+            "question": "Qu'est-ce que l'activité optique d'une substance ?",
+            "options": [
+                "Sa capacité à émettre de la lumière dans le noir.",
+                "Sa propriété de changer de couleur selon le pH.",
+                "La propriété d'une substance chirale de faire tourner le plan de polarisation de la lumière polarisée.",
+                "Son aptitude à absorber les rayons ultraviolets."
+            ],
+            "correct": 2,
+            "explication": "C'est la propriété d'une substance chirale de faire tourner d'un angle $\\alpha$ le plan de polarisation de la lumière polarisée qui la traverse."
+        },
+        {
+            "question": "Pourquoi un mélange racémique est-il optiquement inactif ?",
+            "options": [
+                "Parce qu'il ne contient aucune molécule chirale.",
+                "Parce qu'il est un mélange en proportions égales des énantiomères lévogyre et dextrogyre.",
+                "Parce que la lumière ne peut pas le traverser.",
+                "Parce qu'il s'est transformé en zwitterion neutre."
+            ],
+            "correct": 1,
+            "explication": "Un mélange racémique contient 50% de l'énantiomère dextrogyre et 50% du lévogyre, leurs effets optiques s'annulent mutuellement."
+        },
+        {
+            "question": "Dans la représentation de Fischer d'un acide $\\alpha$-aminé, comment doit être disposée la chaîne carbonée la plus longue ?",
+            "options": [
+                "Horizontalement",
+                "En diagonale",
+                "Verticalement",
+                "En cercle"
+            ],
+            "correct": 2,
+            "explication": "La première règle de la représentation de Fischer est que la chaîne carbonée la plus longue est disposée verticalement."
+        },
+        {
+            "question": "Dans la représentation de Fischer, vers où sont orientés le groupe $-NH_{2}$ et l'atome $H$ (placés sur la ligne horizontale) ?",
+            "options": [
+                "Vers l'arrière du plan (triangle en interrompu)",
+                "Vers le haut du plan",
+                "Vers l'avant du plan (triangle plein)",
+                "Vers le bas du plan"
+            ],
+            "correct": 2,
+            "explication": "Le groupe $-NH_{2}$ et le $H$ (sur la ligne horizontale) sont orientés vers l'avant du plan, représentés par un triangle plein."
+        },
+        {
+            "question": "Qu'est-ce qu'un zwitterion (ou amphion) ?",
+            "options": [
+                "Une molécule possédant deux atomes de carbone asymétriques.",
+                "Un ion dipolaire électriquement neutre obtenu par transfert intramoléculaire d'un proton $H^{+}$.",
+                "Un dipeptide composé de deux glycines.",
+                "Un mélange de deux acides $\\alpha$-aminés différents."
+            ],
+            "correct": 1,
+            "explication": "Le zwitterion est un ion dipolaire électriquement neutre, formé quand le groupe carboxyle cède son proton $H^{+}$ au groupe amine."
+        },
+        {
+            "question": "Quelle est l'équation correcte de formation du zwitterion à l'état pur ?",
+            "options": [
+                "$R-CH(NH_{2})-COOH \\rightleftharpoons R-CH(NH_{3}^{+})-COO^{-}$",
+                "$R-CH(NH_{2})-COOH + H_{2}O \\rightarrow R-CH(NH_{2})-COO^{-} + H_{3}O^{+}$",
+                "$R-CH(NH_{3}^{+})-COOH \\rightleftharpoons R-CH(NH_{2})-COO^{-}$",
+                "$R-CH(NH_{2})-COOH \\rightleftharpoons R-CH(NH_{2}^{+})-COOH^{-}$"
+            ],
+            "correct": 0,
+            "explication": "Le transfert intramoléculaire du proton donne l'équilibre : $R-CH(NH_{2})-COOH \\rightleftharpoons R-CH(NH_{3}^{+})-COO^{-}$."
+        },
+        {
+            "question": "Pourquoi dit-on que le zwitterion est un ampholyte (ou amphotère) ?",
+            "options": [
+                "Parce qu'il est soluble à la fois dans l'eau et dans l'huile.",
+                "Parce qu'il est optiquement inactif.",
+                "Parce qu'il se comporte tantôt comme un acide, tantôt comme une base.",
+                "Parce qu'il possède deux liaisons peptidiques."
+            ],
+            "correct": 2,
+            "explication": "Un amphotère possède un caractère acide (il peut céder un proton) et un caractère basique (il peut capter un proton)."
+        },
+        {
+            "question": "En milieu fortement basique (pH > 11), sous quelle forme prédomine un acide $\\alpha$-aminé ?",
+            "options": [
+                "Sous forme de cation ($R-CH(NH_{3}^{+})-COOH$)",
+                "Sous forme d'anion ($R-CH(NH_{2})-COO^{-}$)",
+                "Sous forme d'amphion neutre",
+                "Sous forme de molécule non ionisée"
+            ],
+            "correct": 1,
+            "explication": "Sur l'axe des pH du cours, pour un pH > 11, c'est l'anion $R-CH(NH_{2})-COO^{-}$ qui prédomine (le groupe $NH_{3}^{+}$ a cédé son proton)."
+        },
+        {
+            "question": "Quelle espèce prédomine dans une solution aqueuse d'acide $\\alpha$-aminé si le pH est très acide (pH < 1,5) ?",
+            "options": [
+                "Le cation ($R-CH(NH_{3}^{+})-COOH$)",
+                "Le zwitterion",
+                "L'anion",
+                "Le mélange racémique"
+            ],
+            "correct": 0,
+            "explication": "À un pH < 1,5, le milieu est très riche en protons, l'ion carboxylate capte un proton et la molécule devient un cation : $R-CH(NH_{3}^{+})-COOH$."
+        },
+        {
+            "question": "Que se passe-t-il lorsque le zwitterion réagit en tant que base dans un milieu acide ?",
+            "options": [
+                "Il libère de l'eau.",
+                "L'ion $-NH_{3}^{+}$ cède un proton.",
+                "L'ion carboxylate $-COO^{-}$ capte un proton ($H_{3}O^{+}$) pour reformer la fonction $-COOH$.",
+                "Il se sépare en deux acides aminés distincts."
+            ],
+            "correct": 2,
+            "explication": "Le caractère basique est porté par le groupe $-COO^{-}$ qui peut capter un proton du milieu acide ($H_{3}O^{+}$) : $R-CH(NH_{3}^{+})-COO^{-} + H_{3}O^{+} \\rightleftharpoons R-CH(NH_{3}^{+})-COOH + H_{2}O$."
+        },
+        {
+            "question": "Comment se forme une liaison peptidique ?",
+            "options": [
+                "Par addition de dioxygène sur un carbone $\\alpha$.",
+                "Par élimination d'une molécule d'eau ($H_{2}O$) entre le groupe carboxyle d'un acide aminé et le groupe amine d'un autre.",
+                "Par réaction d'un acide $\\alpha$-aminé avec le sodium métallique.",
+                "Par décarboxylation de deux acides aminés simultanément."
+            ],
+            "correct": 1,
+            "explication": "La liaison peptidique se forme par condensation : élimination d'une molécule d'eau entre deux molécules d'acides $\\alpha$-aminés."
+        },
+        {
+            "question": "Quelle est la configuration spatiale naturelle de la liaison peptidique ?",
+            "options": [
+                "Cis",
+                "Trans",
+                "Gauche",
+                "Éclipsée"
+            ],
+            "correct": 1,
+            "explication": "Le cours mentionne explicitement que la configuration de la liaison peptidique est *trans*."
+        },
+        {
+            "question": "Quelle est la limite de masse molaire qui permet de distinguer un peptide d'une protéine ?",
+            "options": [
+                "$1000\\text{ g/mol}$",
+                "$5000\\text{ g/mol}$",
+                "$10000\\text{ g/mol}$",
+                "$500\\text{ g/mol}$"
+            ],
+            "correct": 1,
+            "explication": "Les peptides ont une masse molaire inférieure à $5000\\text{ g/mol}$, tandis que les protéines sont des polypeptides de masse molaire supérieure à cette limite."
+        },
+        {
+            "question": "Combien de dipeptides différents obtient-on en mélangeant simplement en quantité équimolaire deux acides $\\alpha$-aminés différents (ex: Glycine et Alanine) ?",
+            "options": [
+                "1 seul",
+                "2 dipeptides",
+                "3 dipeptides",
+                "4 dipeptides différents"
+            ],
+            "correct": 3,
+            "explication": "On obtient 4 dipeptides différents : Gly-Gly, Gly-Ala, Ala-Ala et Ala-Gly. C'est pour éviter cela qu'on fait des synthèses sélectives."
+        },
+        {
+            "question": "Dans le protocole de synthèse sélective du dipeptide Ala-Gly, comment bloque-t-on la fonction $-NH_{2}$ de l'alanine ?",
+            "options": [
+                "En la transformant en ester avec du méthanol.",
+                "En la chauffant à $300^{\\circ}C$.",
+                "En la transformant en amide à l'aide d'un chlorure d'acyle (ex: chlorure de méthanoyle).",
+                "En ajoutant de la soude concentrée."
+            ],
+            "correct": 2,
+            "explication": "Pour empêcher la fonction amine de réagir, on la \"bloque\" en la transformant en amide avec un chlorure d'acyle."
+        },
+        {
+            "question": "Lors de la synthèse sélective, quelle méthode est utilisée pour bloquer la fonction $-COOH$ de la Glycine ?",
+            "options": [
+                "On la transforme en ester par réaction avec un alcool (le méthanol).",
+                "On la transforme en amide par ajout d'ammoniac.",
+                "On la fait réagir avec le chlorure de thionyle.",
+                "On procède à sa décarboxylation."
+            ],
+            "correct": 0,
+            "explication": "Pour protéger le groupe carboxyle de la glycine, on l'estérifie : on le transforme en ester à l'aide d'un alcool ($R-OH$)."
+        },
+        {
+            "question": "Pour que la formation de la liaison peptidique soit rapide et totale, comment \"active-t-on\" la fonction $-COOH$ de l'Alanine ?",
+            "options": [
+                "En la chauffant au rouge.",
+                "En la transformant en chlorure d'acyle grâce au chlorure de thionyle ($SOCl_{2}$).",
+                "En ajoutant un catalyseur métallique.",
+                "En la dissolvant dans l'eau salée."
+            ],
+            "correct": 1,
+            "explication": "La fonction acide carboxylique est peu réactive. On l'active en la transformant en chlorure d'acyle, qui est beaucoup plus réactif, en utilisant le $SOCl_{2}$."
+        },
+        {
+            "question": "Une fois le dipeptide Ala-Gly formé, comment retire-t-on les groupes de blocage pour régénérer les fonctions $-NH_{2}$ et $-COOH$ terminales ?",
+            "options": [
+                "Par combustion",
+                "Par oxydation ménagée",
+                "Par hydrolyse",
+                "Par déshydratation"
+            ],
+            "correct": 2,
+            "explication": "Le cours conclut le protocole de synthèse en précisant qu'une fois la liaison peptidique établie, on régénère les fonctions bloquées par hydrolyse."
+        },
+        {
+            "question": "Que signifie le symbole \"Gly-Ala\" ?",
+            "options": [
+                "Un mélange physique de glycine et d'alanine.",
+                "Un dipeptide où la glycine porte le groupe $-NH_{2}$ libre et l'alanine le groupe $-COOH$ libre.",
+                "Une molécule de glycine qui a remplacé une alanine.",
+                "Le nom d'un enzyme."
+            ],
+            "correct": 1,
+            "explication": "Par convention d'écriture des peptides, l'acide aminé placé à gauche (N-terminal) garde son groupe amine libre, et celui à droite (C-terminal) garde son groupe carboxyle libre."
+        },
+        {
+            "question": "Si l'on veut synthétiser le dipeptide Ala-Gly, quel atome de l'alanine va réagir directement avec la glycine pour former la liaison peptidique ?",
+            "options": [
+                "L'atome d'azote de son groupe amine.",
+                "Le carbone de son groupe carboxyle (préalablement activé).",
+                "Le carbone asymétrique $\\alpha$.",
+                "Le groupe méthyle de sa chaîne latérale."
+            ],
+            "correct": 1,
+            "explication": "Dans Ala-Gly, l'alanine fournit son groupe $-COOH$ (activé en chlorure d'acyle) pour qu'il subisse l'attaque de l'azote du groupe $-NH_{2}$ de la glycine."
+        },
+        {
+            "question": "Parmi ces affirmations concernant les espèces chimiques d'un acide $\\alpha$-aminé en solution aqueuse, laquelle est vraie ?",
+            "options": [
+                "Les trois espèces (cation, amphion, anion) n'existent jamais simultanément.",
+                "Le pH n'a aucune influence sur la charge de la molécule.",
+                "À un pH compris entre 1,5 et 11, l'espèce prédominante est le zwitterion.",
+                "L'anion prédomine toujours, quel que soit le pH."
+            ],
+            "correct": 2,
+            "explication": "Le diagramme de prédominance du cours indique que les trois espèces coexistent en solution, mais qu'entre pH 1,5 et 11, c'est l'amphion (zwitterion) qui prédomine largement."
+        }
+    ]
+}

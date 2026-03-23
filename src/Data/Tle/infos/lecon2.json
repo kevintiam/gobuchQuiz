@@ -1,0 +1,176 @@
+{
+    "metadata": {
+      "unite": "Unité 29",
+      "niveau": "Terminale CDE",
+      "lecon": "Leçon 2",
+      "titre": "Les structures de données",
+      "description": "Apprenez à manipuler les tableaux, les enregistrements et les algorithmes de recherche."
+    },
+    "questions": [
+      {
+        "question": "Selon le cours, qu'est-ce qu'une structure de données ?",
+        "options": [
+          "Une boucle conditionnelle qui s'exécute indéfiniment.",
+          "Un type de variable fabriquée à partir d'autres types de variables (généralement de base).",
+          "Une instruction d'affectation multiple.",
+          "Le processeur central d'un ordinateur."
+        ],
+        "correct": 1,
+        "explication": "Le cours définit une structure de données comme un type de variable fabriquée à partir d'autres types de variables."
+      },
+      {
+        "question": "Qu'est-ce qu'un 'enregistrement' (ou structure) en algorithmique ?",
+        "options": [
+          "Une variable composée regroupant logiquement plusieurs variables, appelées champs.",
+          "Une suite de variables de même type repérées par un index.",
+          "Une méthode permettant de trier un tableau.",
+          "Une structure de données fonctionnant sur le principe FIFO."
+        ],
+        "correct": 0,
+        "explication": "Un type enregistrement est obtenu en juxtaposant plusieurs variables (les champs) qui peuvent être de types différents."
+      },
+      {
+        "question": "Comment appelle-t-on les différentes variables qui composent un enregistrement ?",
+        "options": [
+          "Des indices",
+          "Des pointeurs",
+          "Des champs",
+          "Des itérateurs"
+        ],
+        "correct": 2,
+        "explication": "Les différentes variables regroupées dans un enregistrement sont appelées des 'champs', repérées par un identificateur."
+      },
+      {
+        "question": "Si 'e' est une variable de type enregistrement possédant le champ 'note', comment accède-t-on à la valeur de ce champ ?",
+        "options": [
+          "e[note]",
+          "e(note)",
+          "e->note",
+          "e.note"
+        ],
+        "correct": 3,
+        "explication": "Pour accéder à un champ d'une variable de type structuré, on utilise la notation pointée : nom_variable.nom_champ (ex: e.note)."
+      },
+      {
+        "question": "Dans un algorithme, où doit-on déclarer un type 'Enregistrement' ?",
+        "options": [
+          "Dans le corps de l'algorithme, après le mot-clé Début.",
+          "Dans la partie des déclarations, juste après celle des constantes.",
+          "Tout à la fin de l'algorithme.",
+          "Directement à l'intérieur d'une boucle Pour."
+        ],
+        "correct": 1,
+        "explication": "Le cours précise que la déclaration d'un type enregistrement se fait dans la partie de la déclaration des variables, juste après celle des constantes."
+      },
+      {
+        "question": "Laquelle de ces affirmations est VRAIE concernant un tableau ?",
+        "options": [
+          "Ses éléments peuvent être de types différents.",
+          "Tous ses éléments ont le même type de base et son nombre d'éléments est fixé.",
+          "Sa taille augmente automatiquement quand on ajoute des données.",
+          "Il permet un accès aux éléments sans utiliser d'index."
+        ],
+        "correct": 1,
+        "explication": "Les tableaux vérifient deux propriétés : tous les éléments ont le même type de base, et le nombre d'éléments (taille) est fixé."
+      },
+      {
+        "question": "Quelle est la syntaxe correcte pour déclarer un tableau en algorithmique ?",
+        "options": [
+          "Tableau Nom_tableau(taille) de type_éléments;",
+          "Nom_tableau: Tableau [indice_min...indice_max] de type_éléments_tableau;",
+          "type_éléments Nom_tableau[indice_max];",
+          "Nom_tableau = Tableau de type_éléments_tableau;"
+        ],
+        "correct": 1,
+        "explication": "La syntaxe donnée dans le cours est : Nom_tableau: Tableau [indice_min...indice_max] de type_éléments_tableau ;"
+      },
+      {
+        "question": "Parmi les propositions suivantes, laquelle représente la bonne instruction pour affecter la valeur 12 au premier élément du tableau 'note' ?",
+        "options": [
+          "note.1 ← 12",
+          "12 ← note[1]",
+          "note[1] ← 12",
+          "Lire(note, 12)"
+        ],
+        "correct": 2,
+        "explication": "Pour modifier un élément, on utilise l'affectation sur l'index ciblé : Nom_tableau[indice] ← valeur."
+      },
+      {
+        "question": "Quels sont les deux types d'algorithmes de recherche dans un tableau étudiés dans ce cours ?",
+        "options": [
+          "Recherche croisée et linéaire",
+          "Recherche séquentielle et dichotomique",
+          "Recherche aléatoire et ordonnée",
+          "Recherche par index et par valeur"
+        ],
+        "correct": 1,
+        "explication": "Le cours distingue deux types de recherche : la recherche séquentielle et la recherche dichotomique."
+      },
+      {
+        "question": "Quelle condition est OBLIGATOIRE pour pouvoir appliquer la recherche dichotomique sur un tableau ?",
+        "options": [
+          "Le tableau ne doit contenir que des nombres positifs.",
+          "Le tableau doit être préalablement trié.",
+          "Le tableau doit contenir un nombre impair d'éléments.",
+          "Le tableau ne doit pas avoir de valeurs en double."
+        ],
+        "correct": 1,
+        "explication": "La méthode de recherche dichotomique s'applique uniquement si le tableau est déjà trié."
+      },
+      {
+        "question": "À quelle technique algorithmique s'apparente la recherche dichotomique ?",
+        "options": [
+          "La force brute",
+          "Le parcours en profondeur",
+          "Diviser pour Régner",
+          "Le tri à bulles"
+        ],
+        "correct": 2,
+        "explication": "Le cours précise que la recherche dichotomique s'apparente à la technique « Diviser pour Régner »."
+      },
+      {
+        "question": "Comment fonctionne la recherche séquentielle ?",
+        "options": [
+          "Elle coupe le tableau en deux à chaque étape.",
+          "Elle compare l'élément avec le dernier, puis le premier, de manière alternée.",
+          "Elle trie le tableau puis trouve l'élément.",
+          "Elle parcourt le tableau à partir du premier élément et s'arrête dès qu'elle trouve l'élément cherché."
+        ],
+        "correct": 3,
+        "explication": "La recherche séquentielle consiste à parcourir le tableau depuis le début et à s'arrêter dès que l'élément est trouvé."
+      },
+      {
+        "question": "L'algorithme de recherche séquentielle du cours recherche-t-il toutes les occurrences d'un même élément ?",
+        "options": [
+          "Oui, il parcourt toujours le tableau jusqu'à la fin.",
+          "Oui, à condition que l'élément apparaisse au moins deux fois.",
+          "Non, il s'arrête dès la première occurrence trouvée.",
+          "Le cours ne le précise pas."
+        ],
+        "correct": 2,
+        "explication": "Le cours indique explicitement : '(on ne cherche pas toutes les occurrences d'un élément)', la boucle s'arrête dès que l'élément est trouvé."
+      },
+      {
+        "question": "Dans la boucle de recherche séquentielle (Tantque i <= n ET T[i] <> m), que permet de vérifier 'T[i] <> m' ?",
+        "options": [
+          "Que l'indice courant n'a pas dépassé la taille du tableau.",
+          "Que l'élément actuellement inspecté n'est pas celui qu'on recherche.",
+          "Que le tableau n'est pas vide.",
+          "Que l'élément recherché est plus grand que l'élément actuel."
+        ],
+        "correct": 1,
+        "explication": "La condition 'T[i] <> m' signifie qu'on continue de chercher (de boucler) TANT QUE l'élément actuel (T[i]) est différent de l'élément recherché (m)."
+      },
+      {
+        "question": "À la fin de l'algorithme de recherche séquentielle, comment détermine-t-on si l'élément a été trouvé ?",
+        "options": [
+          "Si la variable 'm' est devenue égale à 0.",
+          "Si l'indice 'i' est strictement supérieur à 'n'.",
+          "Si l'indice 'i' est inférieur ou égal à 'n'.",
+          "Si le tableau 'T' n'est pas vide."
+        ],
+        "correct": 2,
+        "explication": "Si l'algorithme sort de la boucle avec 'i <= n', cela signifie qu'il a trouvé l'élément avant de dépasser la taille finale du tableau. Sinon (i > n), l'élément est introuvable."
+      }
+    ]
+  }

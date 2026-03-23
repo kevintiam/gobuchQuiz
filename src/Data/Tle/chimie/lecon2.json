@@ -1,0 +1,341 @@
+{
+    "metadata": {
+        "unite": "Chimie Organique",
+        "niveau": "Terminale C-D",
+        "lecon": "Leçon 2",
+        "titre": "Les acides carboxyliques et leurs dérivés",
+        "description": "Évaluation approfondie de 30 questions sur la structure, la nomenclature, la réactivité des acides carboxyliques et la saponification."
+    },
+    "questions": [
+        {
+            "question": "Quelle est la formule générale d'un acide carboxylique à chaîne carbonée saturée et non cyclique ?",
+            "options": [
+                "$C_{n}H_{2n+2}O$",
+                "$C_{n}H_{2n}O_{2}$",
+                "$C_{n}H_{2n-2}O_{2}$",
+                "$C_{n}H_{2n+1}OH$"
+            ],
+            "correct": 1,
+            "explication": "Le cours définit la formule générale des acides carboxyliques saturés non cycliques comme étant $C_{n}H_{2n}O_{2}$."
+        },
+        {
+            "question": "Quelle est la géométrie du carbone fonctionnel du groupe carboxyle ($-COOH$) ?",
+            "options": [
+                "Tétraédrique",
+                "Linéaire",
+                "Trigonale et plane",
+                "Pyramidale"
+            ],
+            "correct": 2,
+            "explication": "Le groupe carboxyle est plan et le carbone fonctionnel a une géométrie trigonale, avec des angles avoisinant les $120^{\\circ}$."
+        },
+        {
+            "question": "Quel est le nom systématique de la molécule $CH_{3}-CH(CH_{3})-CH_{2}-COOH$ ?",
+            "options": [
+                "Acide 2-méthylbutanoïque",
+                "Acide pentanoïque",
+                "Acide 3-méthylbutanoïque",
+                "Acide isopentanoïque"
+            ],
+            "correct": 2,
+            "explication": "La chaîne principale contient 4 carbones (butanoïque) et un groupe méthyle est attaché sur le carbone 3 (en comptant à partir du carbone fonctionnel) : c'est l'acide 3-méthylbutanoïque."
+        },
+        {
+            "question": "Quelle règle de nomenclature s'applique pour un composé possédant plusieurs fonctions acides (polyacide) ?",
+            "options": [
+                "On remplace le suffixe -oïque par -al.",
+                "On ajoute le préfixe poly- devant le nom de l'acide.",
+                "On ajoute un préfixe multiplicateur grec (di, tri...) juste avant le suffixe -oïque.",
+                "On nomme chaque fonction séparément avec des numéros."
+            ],
+            "correct": 2,
+            "explication": "Pour les polyacides, on ajoute devant le mot -oïque le mot grec indiquant le nombre de groupes $-COOH$ (exemple : acide éthanédioïque)."
+        },
+        {
+            "question": "À l'état liquide, pourquoi les températures d'ébullition des acides carboxyliques sont-elles plus élevées que celles des alcanes de même structure ?",
+            "options": [
+                "En raison de leur masse molaire plus faible.",
+                "À cause de la formation de dimères liés par des ponts hydrogène.",
+                "Car ils réagissent spontanément avec le dioxygène de l'air.",
+                "Parce qu'ils sont totalement insolubles dans l'eau."
+            ],
+            "correct": 1,
+            "explication": "À l'état liquide, les molécules d'acides carboxyliques sont associées par deux (dimères) du fait de la formation de liaisons ou ponts hydrogène."
+        },
+        {
+            "question": "Quelle est l'équation-bilan traduisant le caractère d'acide faible d'un acide carboxylique dans l'eau ?",
+            "options": [
+                "$R-COOH+H_{2}O\\rightarrow R-CHO+H_{3}O^{+}$",
+                "$R-COOH+H_{2}O\\rightleftharpoons R-COO^{-}+H_{3}O^{+}$",
+                "$R-COOH+OH^{-}\\rightarrow R-COO^{-}+H_{2}O$",
+                "$R-COOH\\rightleftharpoons R-CO^{+}+OH^{-}$"
+            ],
+            "correct": 1,
+            "explication": "Les acides carboxyliques sont des acides faibles qui se dissocient partiellement dans l'eau pour former un ion carboxylate ($R-COO^{-}$) et l'ion oxonium ($H_{3}O^{+}$)."
+        },
+        {
+            "question": "Comment évolue la force d'un acide carboxylique en fonction de son halogénation ?",
+            "options": [
+                "L'halogénation diminue la force de l'acide.",
+                "L'halogénation n'a aucun effet sur l'acidité.",
+                "La force de l'acide augmente avec le nombre d'atomes d'halogène substitués.",
+                "L'acide devient une base forte s'il est très halogéné."
+            ],
+            "correct": 2,
+            "explication": "Le cours montre que la force augmente avec l'halogénation : $CH_{2}Cl-COOH < CHCl_{2}-COOH$."
+        },
+        {
+            "question": "Qu'est-ce que la réaction de décarboxylation d'un acide carboxylique ?",
+            "options": [
+                "L'ajout d'une molécule de $CO_{2}$ pour allonger la chaîne.",
+                "L'élimination d'une molécule de $CO_{2}$ par rupture de la liaison C-C.",
+                "La transformation du groupe $-COOH$ en groupe $-OH$.",
+                "L'oxydation complète de la chaîne carbonée."
+            ],
+            "correct": 1,
+            "explication": "La décarboxylation consiste en l'élimination d'une molécule de dioxyde de carbone ($CO_{2}$) suivant l'équation : $R-COOH\\rightarrow R-H+CO_{2}$."
+        },
+        {
+            "question": "Quel agent chlorurant peut être utilisé pour transformer un acide carboxylique en chlorure d'acyle ?",
+            "options": [
+                "L'acide chlorhydrique ($HCl$)",
+                "Le dichlore gazeux ($Cl_{2}$)",
+                "Le chlorure de sodium ($NaCl$)",
+                "Le pentachlorure de phosphore ($PCl_{5}$) ou le chlorure de thionyle ($SOCl_{2}$)"
+            ],
+            "correct": 3,
+            "explication": "Les chlorures d'acyle sont obtenus par réaction avec un agent chlorurant tel que le $PCl_{5}$ ou le $SOCl_{2}$."
+        },
+        {
+            "question": "Quelle est l'équation-bilan de la formation d'un chlorure d'acyle avec le chlorure de thionyle ($SOCl_{2}$) ?",
+            "options": [
+                "$R-COOH+SOCl_{2}\\rightarrow R-COCl+SO_{2}+HCl$",
+                "$R-COOH+SOCl_{2}\\rightarrow R-Cl+SO_{3}+H_{2}O$",
+                "$2R-COOH+SOCl_{2}\\rightarrow (R-CO)_{2}O+2HCl+SO_{2}$",
+                "$R-COOH+PCl_{5}\\rightarrow R-COCl+POCl_{3}+HCl$"
+            ],
+            "correct": 0,
+            "explication": "L'action du chlorure de thionyle produit un chlorure d'acyle, du dioxyde de soufre et du chlorure d'hydrogène : $R-COOH+SOCl_{2}\\rightarrow R-COCl+SO_{2}+HCl$."
+        },
+        {
+            "question": "Comment nomme-t-on le dérivé $HCOCl$ issu de l'acide méthanoïque ?",
+            "options": [
+                "Chlorure de méthyle",
+                "Chlorure de méthanoïque",
+                "Chlorure de méthanoyle",
+                "Méthanoate de chlore"
+            ],
+            "correct": 2,
+            "explication": "La règle de nomenclature est : chlorure de + préfixe + an + oyle. Le composé $HCOCl$ est donc le chlorure de méthanoyle."
+        },
+        {
+            "question": "Comparativement aux acides carboxyliques, comment caractérise-t-on la réactivité des chlorures d'acyle avec l'eau ou l'alcool ?",
+            "options": [
+                "La réaction est lente, athermique et réversible.",
+                "La réaction est rapide, totale et exothermique.",
+                "Les chlorures d'acyle ne réagissent pas avec l'eau.",
+                "La réaction nécessite un catalyseur comme $H_{2}SO_{4}$."
+            ],
+            "correct": 1,
+            "explication": "Les chlorures d'acyle sont beaucoup plus réactifs. Leur hydrolyse ou estérification est rapide, totale et exothermique."
+        },
+        {
+            "question": "Comment obtient-on un anhydride d'acide ($C_{n}H_{2n-2}O_{3}$) ?",
+            "options": [
+                "Par hydratation d'un alcène en milieu acide.",
+                "Par oxydation ménagée d'un alcool secondaire.",
+                "Par déshydratation intermoléculaire de deux molécules d'acide avec l'agent $P_{4}O_{10}$.",
+                "Par réaction entre un ester et de l'eau."
+            ],
+            "correct": 2,
+            "explication": "Ils sont obtenus par déshydratation intermoléculaire à haute température en présence d'un agent déshydratant ($P_{4}O_{10}$)."
+        },
+        {
+            "question": "Comment nomme-t-on l'anhydride symétrique issu de l'acide orthophtalique ?",
+            "options": [
+                "L'anhydride d'orthophtaloyle",
+                "L'anhydride phtalique",
+                "Le diacide phtalique",
+                "L'ester phtalique"
+            ],
+            "correct": 1,
+            "explication": "Le nom est simplement \"anhydride + nom de l'acide\". L'acide orthophtalique donne l'anhydride phtalique."
+        },
+        {
+            "question": "Que donne la réaction (estérification indirecte) entre un anhydride d'acide et un alcool ?",
+            "options": [
+                "Un ester et de l'eau",
+                "Un chlorure d'acyle et un acide",
+                "Un ester et un acide carboxylique",
+                "Une amide et de l'eau"
+            ],
+            "correct": 2,
+            "explication": "Contrairement à l'estérification classique (qui produit de l'eau), l'estérification à partir d'un anhydride produit un ester et un acide carboxylique. Elle est rapide et totale."
+        },
+        {
+            "question": "Sur un cycle aromatique, comment nomme-t-on l'acide comportant un seul groupe $-COOH$ ?",
+            "options": [
+                "Acide phénolique",
+                "Acide benzène carboxylique (ou acide benzoïque)",
+                "Acide cyclohexanoïque",
+                "Acide benzénoyle"
+            ],
+            "correct": 1,
+            "explication": "Pour les acides cycliques, la règle est : acide + nom du cycle + carboxylique. On l'appelle acide benzène carboxylique (ou acide benzoïque)."
+        },
+        {
+            "question": "Quel est l'ordre de réactivité décroissant entre les acides carboxyliques et leurs dérivés ?",
+            "options": [
+                "Acide carboxylique > Anhydride d'acide > Chlorure d'acyle",
+                "Anhydride d'acide > Chlorure d'acyle > Acide carboxylique",
+                "Chlorure d'acyle > Anhydride d'acide > Acide carboxylique",
+                "Chlorure d'acyle > Acide carboxylique > Anhydride d'acide"
+            ],
+            "correct": 2,
+            "explication": "Le cours précise que les chlorures d'acyle sont les plus réactifs, suivis des anhydrides d'acide (plus réactifs que les acides mais moins que les chlorures)."
+        },
+        {
+            "question": "Qu'est-ce qu'une amide d'un point de vue structural ?",
+            "options": [
+                "Un dérivé d'acide où le groupe $-OH$ est remplacé par un atome d'halogène.",
+                "Un dérivé d'acide où le groupe $-OH$ est remplacé par un groupe amine ($-NH_{2}, -NHR, -NR'R''$).",
+                "Le produit de la réaction entre un ester et l'eau.",
+                "Un composé contenant une double liaison $C=N$."
+            ],
+            "correct": 1,
+            "explication": "Une amide dérive d'un acide par remplacement du groupe hydroxyle ($-OH$) par un groupe amine."
+        },
+        {
+            "question": "Comment synthétise-t-on une amide à partir d'un acide carboxylique et de l'ammoniac ($NH_{3}$) ?",
+            "options": [
+                "Par une réaction unique et explosive à froid.",
+                "En formant d'abord un chlorure d'acyle qui se transforme instantanément.",
+                "En formant un carboxylate d'ammonium, suivi d'une déshydratation par chauffage lent.",
+                "Cette réaction est impossible, il faut obligatoirement passer par un anhydride."
+            ],
+            "correct": 2,
+            "explication": "L'acide et l'ammoniac forment d'abord du carboxylate d'ammonium ($R-COO^{-}NH_{4}^{+}$) qui, par chauffage lent, se déshydrate pour donner l'amide."
+        },
+        {
+            "question": "Quelle classe d'amine ne peut pas réagir avec un chlorure d'acyle pour former une amide substitutée ?",
+            "options": [
+                "L'ammoniac ($NH_{3}$)",
+                "Les amines primaires ($R-NH_{2}$)",
+                "Les amines secondaires ($R-NHR'$)",
+                "Les amines tertiaires ($R-NR'R''$)"
+            ],
+            "correct": 3,
+            "explication": "L'équation indique clairement que la réaction $R-COCl+R-NR'R''\\rightarrow$ pas de réaction. L'amine tertiaire n'a plus d'hydrogène à substituer."
+        },
+        {
+            "question": "Quelle réaction est utilisée industriellement pour synthétiser le paracétamol à partir de l'anhydride éthanoïque ?",
+            "options": [
+                "Une estérification catalysée par l'acide sulfurique.",
+                "Une réaction d'amidification avec le para-aminophénol.",
+                "Une hydrolyse basique totale.",
+                "Une réaction de décarboxylation."
+            ],
+            "correct": 1,
+            "explication": "Le cours montre la synthèse du paracétamol (le $N\\text{-phényléthanamide}$ substitué par un groupe $-OH$) via l'action d'un anhydride sur une amine aromatique."
+        },
+        {
+            "question": "Lors de la synthèse des polyamides comme le Nylon 6-6, quelle est la réaction mise en jeu ?",
+            "options": [
+                "Une réaction d'addition électrophile.",
+                "Une réaction de saponification.",
+                "Une réaction de polycondensation.",
+                "Une polymérisation radicalaire."
+            ],
+            "correct": 2,
+            "explication": "Les polyamides sont synthétisés par des réactions de polycondensation, où le groupe amide est répété tout au long de la chaîne polymérique."
+        },
+        {
+            "question": "Pour accélérer la synthèse du Nylon 6-6, quel réactif plus réactif est utilisé à la place de l'acide hexanedioïque ?",
+            "options": [
+                "Le dichlorure d'hexanedioyle",
+                "L'anhydride hexanedioïque",
+                "L'hexane-1,6-diol",
+                "Le chlorure de thionyle pur"
+            ],
+            "correct": 0,
+            "explication": "Pour accélérer cette réaction lente, on utilise le dichlorure d'hexanedioyle ($ClOC-(CH_{2})_{4}-COCl$) qui est beaucoup plus réactif."
+        },
+        {
+            "question": "Quelle est la définition exacte de la saponification ?",
+            "options": [
+                "L'estérification d'un acide gras par le glycérol.",
+                "L'hydrolyse basique (par $NaOH$ ou $KOH$) des triesters (corps gras).",
+                "L'oxydation ménagée d'un alcool primaire.",
+                "La déshydratation d'un alcool pour former un ester."
+            ],
+            "correct": 1,
+            "explication": "La saponification est définie formellement comme l'hydrolyse basique (utilisant des bases fortes comme $NaOH$ ou $KOH$) des triesters."
+        },
+        {
+            "question": "Quelles sont les trois caractéristiques principales de la réaction de saponification ?",
+            "options": [
+                "Lente, athermique, réversible",
+                "Rapide, endothermique, totale",
+                "Totale, lente, légèrement exothermique",
+                "Limitée, lente, exothermique"
+            ],
+            "correct": 2,
+            "explication": "Le cours stipule que la réaction de saponification est totale, lente et légèrement exothermique."
+        },
+        {
+            "question": "Dans le protocole de préparation du savon, quel est le rôle de l'éthanol lors de la phase de l'empâtage ?",
+            "options": [
+                "Il sert de catalyseur pour accélérer la réaction.",
+                "C'est le réactif principal qui réagit avec la soude.",
+                "Il agit comme un liant qui permet d'homogénéiser le mélange (corps gras et eau).",
+                "Il sert à neutraliser l'excès de base à la fin."
+            ],
+            "correct": 2,
+            "explication": "L'éthanol est utilisé comme un solvant/liant qui permet d'homogénéiser le mélange entre les phases aqueuse et organique."
+        },
+        {
+            "question": "À quoi sert l'étape du relargage dans la fabrication du savon ?",
+            "options": [
+                "À faire bouillir le mélange pour l'homogénéiser.",
+                "À laver le savon pour enlever la soude caustique.",
+                "À faire précipiter le savon en versant le mélange dans de l'eau salée saturée.",
+                "À rajouter du parfum à la pâte de savon."
+            ],
+            "correct": 2,
+            "explication": "Le relargage consiste à faire précipiter le savon dans une solution saturée d'eau salée, car le savon y est très peu soluble."
+        },
+        {
+            "question": "Pourquoi réalise-t-on la cuisson de la saponification au bain-marie à $90^{\\circ}C$ ?",
+            "options": [
+                "Pour évaporer tout le glycérol du mélange.",
+                "Parce que la réaction est endothermique et a besoin de beaucoup d'énergie.",
+                "Le chauffage permet d'accélérer la cinétique de la réaction (gagner du temps).",
+                "Pour éviter que le savon ne prenne feu."
+            ],
+            "correct": 2,
+            "explication": "La réaction étant naturellement lente, la cuisson au bain-marie à environ $90^{\\circ}C$ permet d'accélérer la réaction et de gagner du temps."
+        },
+        {
+            "question": "Quels sont les deux produits principaux issus de la saponification d'un triglycéride (comme la myristine) par la soude ?",
+            "options": [
+                "Un carboxylate de sodium (le savon) et du glycérol.",
+                "Un acide gras et du glycérol.",
+                "Un ester et de l'eau.",
+                "Une amide et de l'éthanol."
+            ],
+            "correct": 0,
+            "explication": "L'équation bilan de la saponification d'un triglycéride produit 3 molécules de carboxylate de sodium (le savon) et 1 molécule de glycérol."
+        },
+        {
+            "question": "Dans les calculs de laboratoire, que représente techniquement \"l'indice de saponification\" d'un corps gras ?",
+            "options": [
+                "Le pourcentage de pureté du savon obtenu.",
+                "La masse molaire totale du triglycéride.",
+                "Le rendement massique de la réaction d'empâtage.",
+                "La masse de base forte ($KOH$ ou $NaOH$) nécessaire pour saponifier $1\\text{ g}$ de corps gras."
+            ],
+            "correct": 3,
+            "explication": "L'indice de saponification correspond à la masse (souvent exprimée en mg) de base forte nécessaire pour saponifier complètement 1 gramme de corps gras."
+        }
+    ]
+}

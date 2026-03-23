@@ -1,0 +1,452 @@
+{
+    "metadata": {
+        "unite": "Unité 8",
+        "niveau": "Terminale CDE",
+        "lecon": "Leçon 1",
+        "titre": "Généralités sur les algorithmes et les structures de contrôle",
+        "description": "Révisions sur les structures de contrôle, de données et l'exécution pas à pas."
+    },
+
+    "questions": [
+        {
+            "question": "Quelle est la définition exacte d'un algorithme selon le cours ?",
+            "options": [
+                "Une instruction donnée à un ordinateur pour afficher un message.",
+                "Une suite finie et ordonnée d'instructions permettant de résoudre un problème.",
+                "Un type de variable fabriquée à partir de types de base.",
+                "Un logiciel de programmation complexe."
+            ],
+            "correct": 1,
+            "explication": "Le cours définit l'algorithme comme une suite finie ordonnée d'instructions permettant de résoudre un problème donné."
+        },
+        {
+            "question": "Quelles sont les trois parties principales qui constituent un algorithme ?",
+            "options": [
+                "Lecture, Écriture, Affectation.",
+                "Variables, Constantes, Expressions.",
+                "L'entête, la partie des déclarations et le corps.",
+                "Si, Pour, Tant que."
+            ],
+            "correct": 2,
+            "explication": "Un algorithme est composé de trois parties : l'entête, la partie des déclarations (pour les variables et constantes) et le corps (contenant les instructions)."
+        },
+        {
+            "question": "Quel type d'instruction permet à l'utilisateur de saisir une valeur au clavier ?",
+            "options": [
+                "L'écriture",
+                "L'affectation",
+                "La lecture",
+                "La structure itérative"
+            ],
+            "correct": 2,
+            "explication": "L'instruction de lecture permet de faire saisir à l'utilisateur la valeur d'une variable au clavier via la syntaxe 'Lire (nom_variable)'."
+        },
+        {
+            "question": "Quelle est la syntaxe correcte pour l'affectation d'une valeur à une variable ?",
+            "options": [
+                "Lire (nom_variable) ← valeur;",
+                "Ecrire (nom_variable) ← valeur;",
+                "nom_variable ← valeur;",
+                "nom_variable == valeur;"
+            ],
+            "correct": 2,
+            "explication": "L'affectation est l'instruction permettant d'affecter une valeur à une variable en utilisant la flèche '←'."
+        },
+        {
+            "question": "Parmi ces opérateurs, lequel est un opérateur de comparaison ?",
+            "options": [
+                "mod",
+                "<>",
+                "&&",
+                "div"
+            ],
+            "correct": 1,
+            "explication": "L'opérateur '<>' signifie 'différent' et appartient à la catégorie des opérateurs de comparaison."
+        },
+        {
+            "question": "Qu'est-ce qu'une structure de données ?",
+            "options": [
+                "Une boucle qui se répète indéfiniment.",
+                "Un type de variable fabriquée à partir d'autres types de variables.",
+                "Un ordre donné directement au processeur.",
+                "Le nom donné à l'entête d'un algorithme."
+            ],
+            "correct": 1,
+            "explication": "Une structure de données est un type de variable fabriqué à partir d'autres types (généralement les types de base)."
+        },
+        {
+            "question": "Comment définit-on un tableau dans ce cours ?",
+            "options": [
+                "Une suite de variables de types différents.",
+                "Une suite de variables de même type repérée par des index.",
+                "Une structure dynamique où le dernier entré est le premier sorti.",
+                "Une condition alternative complète."
+            ],
+            "correct": 1,
+            "explication": "Le tableau est une suite de plusieurs variables de même type repérée par des index."
+        },
+        {
+            "question": "Quelle est la particularité d'un 'Enregistrement' par rapport à un tableau ?",
+            "options": [
+                "Il est forcément plus petit.",
+                "On ne peut pas y accéder par des index.",
+                "Il peut contenir des variables de différents types.",
+                "C'est une structure de type FIFO."
+            ],
+            "correct": 2,
+            "explication": "À la différence des tableaux, les enregistrements sont des ensembles de variables qui peuvent être de différents types."
+        },
+        {
+            "question": "Quelle structure de données suit le principe LIFO (Last In First Out) ?",
+            "options": [
+                "La File d'attente",
+                "Le Tableau",
+                "La Pile",
+                "L'Enregistrement"
+            ],
+            "correct": 2,
+            "explication": "La Pile est une structure dynamique où l'élément extrait est celui introduit le plus récemment (LIFO : dernier entré, premier sorti)."
+        },
+        {
+            "question": "Que signifie l'acronyme FIFO pour une File d'attente ?",
+            "options": [
+                "Final Input Final Output",
+                "First In First Out",
+                "Fast In Fast Out",
+                "Fixed In Fixed Out"
+            ],
+            "correct": 1,
+            "explication": "Pour une File (ou Queue), on parle de FIFO : First In First Out, soit premier entré, premier sorti."
+        },
+        {
+            "question": "Quelle structure de contrôle utilise-t-on pour tester si un individu est mineur ?",
+            "options": [
+                "Structure répétitive",
+                "Structure alternative",
+                "Structure itérative",
+                "Structure de données"
+            ],
+            "correct": 1,
+            "explication": "On utilise une structure alternative (conditionnelle 'Si') pour exécuter une action ou une autre selon le résultat d'un test."
+        },
+        {
+            "question": "Quelle est la différence entre une structure alternative 'réduite' et 'complète' ?",
+            "options": [
+                "La réduite n'utilise pas de variables.",
+                "La complète propose un bloc d'instructions 'Sinon'.",
+                "La réduite est plus rapide à exécuter.",
+                "La complète ne contient pas de 'FinSi'."
+            ],
+            "correct": 1,
+            "explication": "La structure complète contient un 'Sinon' (action si le test est faux), alors que la réduite ne contient qu'un bloc 'Si'."
+        },
+        {
+            "question": "Dans quel cas utilise-t-on une boucle 'Pour' ?",
+            "options": [
+                "Lorsque le nombre de répétitions est indéterminé.",
+                "Lorsque le nombre de répétitions est fini et connu.",
+                "Pour tester une condition logique 'Vrai' ou 'Faux'.",
+                "Pour déclarer des variables globales."
+            ],
+            "correct": 1,
+            "explication": "La boucle 'Pour' est utilisée lorsque le nombre de répétitions est fini."
+        },
+        {
+            "question": "Comment appelle-t-on les boucles 'Tant que' et 'Répéter' ?",
+            "options": [
+                "Des boucles constantes",
+                "Des structures alternatives réduites",
+                "Des boucles conditionnelles",
+                "Des instructions de base"
+            ],
+            "correct": 2,
+            "explication": "Les boucles 'Tant que... faire' et 'Répéter... jusqu'à' sont qualifiées de boucles conditionnelles car elles dépendent d'une condition."
+        },
+        {
+            "question": "Dans l'algorithme PGCD, pourquoi utilise-t-on 'Tant que' au lieu de 'Pour' ?",
+            "options": [
+                "Parce que 'Tant que' est plus facile à écrire.",
+                "Parce qu'on ne connaît pas à l'avance le nombre de répétitions nécessaires.",
+                "Parce que les variables sont des entiers.",
+                "Parce que l'algorithme n'a pas de 'FinSi'."
+            ],
+            "correct": 1,
+            "explication": "On ne peut pas utiliser 'Pour' car le nombre de soustractions nécessaires pour trouver le PGCD n'est pas connu à l'avance ; cela dépend des valeurs de 'a' et 'b'."
+        },
+        {
+            "question": "Quel est le rôle de l'opérateur 'mod' ?",
+            "options": [
+                "Calculer la division entière.",
+                "Calculer le reste d'une division entière.",
+                "Multiplier deux nombres.",
+                "Vérifier si deux nombres sont égaux."
+            ],
+            "correct": 1,
+            "explication": "L'opérateur 'mod' (modulo) permet d'obtenir le reste d'une division entière."
+        },
+        {
+            "question": "Que faut-il faire avant d'utiliser une variable dans un algorithme ?",
+            "options": [
+                "L'afficher à l'écran.",
+                "La définir par son nom et son type dans la partie déclaration.",
+                "Lui affecter immédiatement la valeur zéro.",
+                "La placer dans le corps de l'algorithme."
+            ],
+            "correct": 1,
+            "explication": "Pour utiliser une variable, on doit la définir par son nom suivi de la nature (type) des données qu'elle contiendra."
+        },
+        {
+            "question": "Lequel de ces types n'est PAS un type de base cité dans le cours ?",
+            "options": [
+                "Entier",
+                "Booleen",
+                "Pile",
+                "Chaine"
+            ],
+            "correct": 2,
+            "explication": "Entier, Booleen et Chaine sont des types de base. La 'Pile' est une structure de données (type construit)."
+        },
+        {
+            "question": "Quelle instruction est utilisée pour afficher un résultat à l'écran ?",
+            "options": [
+                "Lire",
+                "Affecter",
+                "Ecrire",
+                "Initialiser"
+            ],
+            "correct": 2,
+            "explication": "L'instruction 'Ecrire' permet d'afficher la valeur d'une variable ou un message à l'écran."
+        },
+        {
+            "question": "Dans une Liste, comment accède-t-on à un élément ?",
+            "options": [
+                "En connaissant uniquement son index.",
+                "En connaissant son précédent ou son suivant.",
+                "On ne peut pas y accéder après l'insertion.",
+                "En utilisant l'instruction 'Lire'."
+            ],
+            "correct": 1,
+            "explication": "À la différence du tableau, pour accéder à un élément dans une liste, il faut connaître son précédent ou son suivant."
+        },
+        {
+            "question": "Selon le cours, quelle est la définition d'un algorithme ?",
+            "options": [
+                "Un langage de programmation utilisé pour créer des applications.",
+                "Un composant physique d'un ordinateur.",
+                "Une suite finie et ordonnée d'instructions permettant de résoudre un problème.",
+                "Un type de donnée permettant de stocker des valeurs."
+            ],
+            "correct": 2,
+            "explication": "Le cours définit clairement un algorithme comme 'une suite finie ordonnée d'instructions permettant de résoudre un problème donné' (page 3)."
+        },
+        {
+            "question": "Quelles sont les trois parties principales qui composent un algorithme, d'après le cours ?",
+            "options": [
+                "Le préambule, le développement et la conclusion.",
+                "L'en-tête, la partie des déclarations et le corps.",
+                "L'initialisation, le traitement et la finalisation.",
+                "La lecture, le calcul et l'écriture."
+            ],
+            "correct": 1,
+            "explication": "D'après la réponse attendue dans la situation problème (page 2), les différentes parties d'un algorithme sont l'en-tête, la partie des déclarations et le corps."
+        },
+        {
+            "question": "Parmi les instructions simples suivantes, laquelle permet de saisir une valeur fournie par l'utilisateur ?",
+            "options": [
+                "Ecrire()",
+                "Lire()",
+                "Affectation (←)",
+                "Tantque()"
+            ],
+            "correct": 1,
+            "explication": "La syntaxe 'Lire (nom_variable)' est décrite comme l'instruction qui permet de faire saisir la valeur d'une variable au clavier (page 3)."
+        },
+        {
+            "question": "Quel est le rôle de l'instruction d'affectation dans un algorithme ?",
+            "options": [
+                "Afficher un résultat à l'écran.",
+                "Tester une condition.",
+                "Stocker une valeur dans une variable.",
+                "Répéter une séquence d'instructions."
+            ],
+            "correct": 2,
+            "explication": "L'affectation est définie comme 'l'instruction permettant d'affecter une valeur à une variable' en utilisant la syntaxe 'nom_variable ← valeur' (page 3)."
+        },
+        {
+            "question": "Quelle structure de données est décrite comme 'une suite de plusieurs variables de même type repérée par des index' ?",
+            "options": [
+                "Un enregistrement",
+                "Une pile",
+                "Une file d'attente",
+                "Un tableau"
+            ],
+            "correct": 3,
+            "explication": "Le cours définit un tableau comme 'une suite de plusieurs variables de même type repérée par des index' (page 3)."
+        },
+        {
+            "question": "Quelle est la principale différence entre un tableau et un enregistrement ?",
+            "options": [
+                "Un tableau ne peut contenir que des nombres, alors qu'un enregistrement peut contenir du texte.",
+                "Un tableau a une taille fixe, alors qu'un enregistrement a une taille dynamique.",
+                "Un tableau contient des variables de même type, tandis qu'un enregistrement peut contenir des variables de types différents.",
+                "Un tableau est une structure de contrôle, alors qu'un enregistrement est une instruction simple."
+            ],
+            "correct": 2,
+            "explication": "Le cours indique que les enregistrements sont un ensemble de variables, mais 'à la différence des tableaux, ils peuvent être de différents types' (page 3)."
+        },
+        {
+            "question": "À quelle propriété fait référence le terme LIFO (Last In First Out) ?",
+            "options": [
+                "À une file d'attente (queue).",
+                "À une pile (stack).",
+                "À un tableau (array).",
+                "À un enregistrement (record)."
+            ],
+            "correct": 1,
+            "explication": "Le cours précise que la pile est une structure de données avec la propriété LIFO : 'dernier entré, premier sorti' (page 4)."
+        },
+        {
+            "question": "Quelle structure de contrôle permet d'exécuter un bloc d'instructions seulement si une condition est vraie, et éventuellement un autre bloc si elle est fausse ?",
+            "options": [
+                "La boucle Pour.",
+                "La structure alternative ou conditionnelle.",
+                "La boucle Tantque.",
+                "L'instruction d'affectation."
+            ],
+            "correct": 1,
+            "explication": "La structure alternative ou conditionnelle est utilisée pour 'exécuter une action ou une autre selon qu'un test est vrai ou faux' (page 4)."
+        },
+        {
+            "question": "Parmi les boucles suivantes, laquelle est généralement utilisée lorsqu'on connaît à l'avance le nombre de répétitions ?",
+            "options": [
+                "Tantque (while)",
+                "Répéter... jusqu'à (do...until)",
+                "Pour (for)",
+                "Toutes les boucles conviennent."
+            ],
+            "correct": 2,
+            "explication": "Le cours distingue la boucle 'Pour' comme ayant 'dont le nombre de répétition est finie' (page 5), ce qui est le cas quand on connaît le nombre d'itérations."
+        },
+        {
+            "question": "Dans l'algorithme de calcul du PGCD fourni en exemple, pourquoi la boucle 'Tantque (a != b)' est-elle utilisée plutôt qu'une boucle 'Pour' ?",
+            "options": [
+                "Parce que le nombre d'itérations dépend des valeurs de a et b et n'est pas connu à l'avance.",
+                "Parce que 'Pour' ne peut pas contenir d'instructions conditionnelles.",
+                "Parce que 'Pour' ne peut pas utiliser de variables.",
+                "Parce que l'algorithme nécessite une structure alternative."
+            ],
+            "correct": 0,
+            "explication": "Une boucle 'Pour' est utilisée quand le nombre d'itérations est connu. Ici, on ne sait pas à l'avance combien de soustractions seront nécessaires, donc une boucle conditionnelle ('Tantque') est plus adaptée."
+        },
+        {
+            "question": "Quelle est la principale caractéristique d'un algorithme de recherche séquentielle dans un tableau ?",
+            "options": [
+                "Il trie les éléments du tableau avant de chercher.",
+                "Il compare l'élément recherché avec chaque élément du tableau, de début à fin, jusqu'à le trouver.",
+                "Il divise le tableau en deux parties pour gagner du temps.",
+                "Il ne peut fonctionner que sur des tableaux de nombres."
+            ],
+            "correct": 1,
+            "explication": "La recherche séquentielle est une compétence visée de la leçon. Par définition, elle parcourt le tableau élément par élément pour trouver la valeur cherchée."
+        },
+        {
+            "question": "Si on veut parcourir l'intégralité d'un tableau pour afficher son contenu, quelle structure de contrôle est la plus appropriée ?",
+            "options": [
+                "Une structure alternative 'Si'.",
+                "Une boucle 'Pour' (for).",
+                "Une instruction d'affectation.",
+                "Une fonction."
+            ],
+            "correct": 1,
+            "explication": "Puisqu'on connaît la taille du tableau, une boucle 'Pour' avec un compteur qui sert d'indice est la structure la plus naturelle pour parcourir tous les éléments."
+        },
+        {
+            "question": "Dans un algorithme, à quoi sert un 'compteur' ?",
+            "options": [
+                "À stocker le résultat d'un calcul.",
+                "À comparer deux valeurs.",
+                "À compter le nombre de fois qu'un événement se produit.",
+                "À afficher un message à l'écran."
+            ],
+            "correct": 2,
+            "explication": "Un compteur est une variable, souvent utilisée dans les boucles, pour compter des occurrences ou contrôler le nombre d'itérations (page 2)."
+        },
+        {
+            "question": "Quel est l'opérateur logique '&&' utilisé pour ?",
+            "options": [
+                "Additionner deux nombres.",
+                "Comparer si deux valeurs sont différentes.",
+                "Vérifier si deux conditions sont toutes les deux vraies (ET logique).",
+                "Vérifier si au moins une des deux conditions est vraie (OU logique)."
+            ],
+            "correct": 2,
+            "explication": "Le cours mentionne '&& (ET logique)' comme un opérateur logique utilisé dans les expressions (page 3)."
+        },
+        {
+            "question": "Dans la situation problème sur la gestion des mots de passe, quel est le critère de validité du mot de passe ?",
+            "options": [
+                "Il doit contenir des chiffres et des lettres.",
+                "Il doit être composé de cinq chiffres dont le premier et le dernier sont premiers entre eux (PGCD = 1).",
+                "Il doit être un nombre premier.",
+                "Il doit être identique à un mot de passe stocké."
+            ],
+            "correct": 1,
+            "explication": "L'énoncé précise : 'ils sont constitués de cinq chiffres, dont le premier chiffre à droite et le dernier chiffre à gauche sont premiers entre eux' (page 6)."
+        },
+        {
+            "question": "Quelle instruction de répétition est la plus adaptée pour garantir que l'utilisateur saisisse un mot de passe correct, selon la situation problème ?",
+            "options": [
+                "Pour (for)",
+                "Répéter... jusqu'à (repeat...until)",
+                "Une structure alternative 'Si'",
+                "L'instruction 'Lire'"
+            ],
+            "correct": 1,
+            "explication": "La consigne est 'On répète la saisie du mot de passe jusqu’à ce que l’utilisateur saisie un mot de passe correct', ce qui correspond parfaitement au fonctionnement d'une boucle 'Répéter... jusqu'à'."
+        },
+        {
+            "question": "Quelle est la valeur du PGCD de deux nombres a et b qui sont premiers entre eux ?",
+            "options": [
+                "0",
+                "a",
+                "b",
+                "1"
+            ],
+            "correct": 3,
+            "explication": "Le rappel dans la situation problème précise : 'On rappelle que deux nombres a et b [sont premiers entre eux] si leur PGCD donne 1' (page 6)."
+        },
+        {
+            "question": "Dans l'exemple d'exécution pas à pas de l'algorithme de PGCD avec a=5 et b=15, quelle opération est effectuée lorsque a=5 et b=10 ?",
+            "options": [
+                "a ← a - b",
+                "b ← b - a",
+                "a ← b - a",
+                "L'algorithme s'arrête"
+            ],
+            "correct": 1,
+            "explication": "Puisque a (5) > b (10) est faux, on entre dans le 'Sinon' et on exécute 'b ← b - a' (page 5-6)."
+        },
+        {
+            "question": "Une variable déclarée de type 'Booléen' en algorithmique peut prendre quelles valeurs ?",
+            "options": [
+                "Entier et Réel",
+                "Vrai ou Faux",
+                "Caractère ou Chaine",
+                "0 ou 1 uniquement"
+            ],
+            "correct": 1,
+            "explication": "Les types de base en algorithmique incluent le type 'Boolean', qui est généralement utilisé pour stocker des valeurs de vérité (vrai/faux)."
+        },
+        {
+            "question": "Parmi ces structures de données, laquelle est une structure dynamique où l'élément extrait est le plus ancien ?",
+            "options": [
+                "La Pile (LIFO)",
+                "Le Tableau",
+                "L'Enregistrement",
+                "La File d'attente (FIFO)"
+            ],
+            "correct": 3,
+            "explication": "La file d'attente (queue) est définie comme une structure dynamique avec la propriété FIFO : 'premier entré, premier sorti' (page 4)."
+        }
+    ]
+}

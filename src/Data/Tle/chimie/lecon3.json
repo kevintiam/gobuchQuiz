@@ -1,0 +1,352 @@
+{
+    "metadata": {
+        "unite": "Chimie Organique",
+        "niveau": "Terminale C-D",
+        "lecon": "Leçon 3",
+        "titre": "Les Amines et la Réaction d'Hoffmann",
+        "description": "Évaluation complète sur la structure, la classification, la nomenclature, les propriétés physiques, la basicité et le mécanisme nucléophile des amines, avec un accent sur la réaction d'Hoffmann."
+    },
+    "questions": [
+        {
+            "question": "En se basant sur la structure de l'ammoniac, comment décrit-on la géométrie de la molécule d'une amine aliphatique ?",
+            "options": [
+                "Linéaire autour de l'atome d'azote.",
+                "Tétraédrique avec un angle de 109.5°.",
+                "Pyramide à base triangulaire.",
+                "Plane triangulaire."
+            ],
+            "correct": 2,
+            "explication": "Comme l'ammoniac, les amines conservent une structure pyramidale à base triangulaire. L'atome d'azote est au sommet, avec ses substituants et le doublet libre à la base."
+        },
+        {
+            "question": "Un composé a pour formule brute $C_4H_{11}N$. Ce composé est forcément une amine aliphatique. Quelle est sa formule générale ?",
+            "options": [
+                "$C_nH_{2n+1}N$",
+                "$C_nH_{2n+3}N$",
+                "$C_nH_{2n-1}N$",
+                "$C_nH_{2n}N$"
+            ],
+            "correct": 1,
+            "explication": "Le cours donne la formule générale des amines aliphatiques comme $C_nH_{2n+3}N$. Pour n=4, on a bien $C_4H_{11}N$."
+        },
+        {
+            "question": "Quelle est la classe de l'amine suivante : $CH_3-CH_2-NH-CH_2-CH_3$ ?",
+            "options": [
+                "Amine primaire",
+                "Amine secondaire",
+                "Amine tertiaire",
+                "Amine quaternaire"
+            ],
+            "correct": 1,
+            "explication": "C'est une amine secondaire car l'atome d'azote est lié à deux groupements carbonés ($CH_3CH_2-$) et un atome d'hydrogène."
+        },
+        {
+            "question": "Quel est le nom IUPAC correct pour l'amine $CH_3-CH(CH_3)-CH_2-NH_2$ ?",
+            "options": [
+                "Isopentylamine",
+                "2-méthylbutanamine",
+                "3-méthylbutanamine",
+                "1-amino-2-méthylbutane"
+            ],
+            "correct": 2,
+            "explication": "La chaîne principale est le butane (4 carbones). Le groupe amine est en position 1 et un méthyle est sur le carbone 3, d'où le nom : 3-méthylbutanamine."
+        },
+        {
+            "question": "Quel est le nom IUPAC de l'amine secondaire $CH_3-CH_2-CH_2-NH-CH_3$ ?",
+            "options": [
+                "N-méthylpropanamine",
+                "N-méthylpropylamine",
+                "Méthylpropylamine",
+                "Propan-1-amine"
+            ],
+            "correct": 0,
+            "explication": "Le nom correct est N-méthylpropanamine. La chaîne principale est le propane (3 carbones) et le méthyle est un substituant sur l'azote, indiqué par le préfixe 'N-'."
+        },
+        {
+            "question": "Pourquoi la température d'ébullition d'une amine primaire est-elle supérieure à celle d'un alcane de masse molaire comparable ?",
+            "options": [
+                "À cause des liaisons hydrogène entre les molécules d'amine.",
+                "Parce que l'azote est plus électronégatif que le carbone.",
+                "À cause de la force des liaisons covalentes N-H.",
+                "Parce que les amines sont polaires."
+            ],
+            "correct": 0,
+            "explication": "Les amines primaires et secondaires peuvent former des liaisons hydrogène intermoléculaires (entre le doublet de l'azote d'une molécule et l'hydrogène N-H d'une autre), ce qui élève leur point d'ébullition par rapport aux alcanes qui ne peuvent pas en former."
+        },
+        {
+            "question": "Comment évolue la solubilité dans l'eau d'une série d'amines primaires lorsque la chaîne carbonée augmente ?",
+            "options": [
+                "Elle augmente régulièrement.",
+                "Elle reste constante.",
+                "Elle diminue.",
+                "Elle augmente jusqu'à un maximum, puis diminue."
+            ],
+            "correct": 2,
+            "explication": "La solubilité dans l'eau est due aux liaisons hydrogène avec l'eau. L'augmentation de la partie hydrophobe (la chaîne carbonée) diminue cette solubilité."
+        },
+        {
+            "question": "Quelle est la base la plus forte selon le cours, en considérant l'effet des groupements alkyles ?",
+            "options": [
+                "$NH_3$ (ammoniac)",
+                "Une amine primaire ($RNH_2$)",
+                "Une amine secondaire ($R_2NH$)",
+                "Une amine tertiaire ($R_3N$)"
+            ],
+            "correct": 2,
+            "explication": "Le cours précise que l'augmentation des groupements alkyles moins encombrants sur l'azote accroît la basicité. Les amines secondaires sont généralement plus basiques que les amines primaires, tertiaires ou l'ammoniac dans des conditions standards (effet inductif donneur)."
+        },
+        {
+            "question": "Pourquoi le caractère basique d'une amine diminue-t-elle si on lie un groupe aryle (ex: $C_6H_5-$) à l'atome d'azote ?",
+            "options": [
+                "L'effet inductif donneur du groupe aryle augmente la basicité.",
+                "Le doublet de l'azote est délocalisé vers le cycle aromatique.",
+                "Le groupe aryle augmente l'encombrement stérique.",
+                "Le groupe aryle forme des liaisons hydrogène intramoléculaires."
+            ],
+            "correct": 1,
+            "explication": "Le doublet non liant de l'azote se délocalise par conjugaison avec le cycle aromatique. Il est donc moins disponible pour capter un proton, ce qui diminue la basicité."
+        },
+        {
+            "question": "Dans la réaction d'une amine avec un halogénure d'alkyle, quel site de l'amine agit comme un nucléophile ?",
+            "options": [
+                "Les atomes d'hydrogène liés à l'azote.",
+                "Le doublet non liant de l'atome d'azote.",
+                "La liaison C-N.",
+                "Le squelette carboné."
+            ],
+            "correct": 1,
+            "explication": "L'azote des amines possède un doublet libre non liant, ce qui en fait un centre riche en électrons, donc un nucléophile qui aime les noyaux (centres électrophiles)."
+        },
+        {
+            "question": "Dans le mécanisme de la réaction d'Hoffmann entre la triéthylamine ($(C_2H_5)_3N$) et l'iodoéthane ($C_2H_5-I$), quel est le site électrophile ?",
+            "options": [
+                "L'atome d'azote de la triéthylamine.",
+                "L'atome d'iode de l'iodoéthane.",
+                "L'atome de carbone de la liaison $C-I$ de l'iodoéthane.",
+                "L'atome d'hydrogène de l'iodoéthane."
+            ],
+            "correct": 2,
+            "explication": "La liaison C-I est polarisée. L'iode est plus électronégatif, donc le carbone est pauvre en électrons (δ+), ce qui en fait un site électrophile."
+        },
+        {
+            "question": "Quel type de liaison est formé entre l'azote de l'amine et le carbone de l'halogénure d'alkyle lors de la réaction d'Hoffmann ?",
+            "options": [
+                "Une liaison covalente normale.",
+                "Une liaison ionique.",
+                "Une liaison covalente dative.",
+                "Une liaison hydrogène."
+            ],
+            "correct": 2,
+            "explication": "La liaison N-C est une liaison covalente dative car les deux électrons de la liaison sont apportés par le doublet libre de l'atome d'azote."
+        },
+        {
+            "question": "La réaction d'Hoffmann permet de passer d'une amine à une amine de classe supérieure. Quel est le principal inconvénient de cette méthode ?",
+            "options": [
+                "Les réactions sont très lentes.",
+                "Les réactions sont non sélectives et conduisent à un mélange de produits.",
+                "Elle nécessite des températures très élevées.",
+                "Elle ne fonctionne qu'avec l'ammoniac."
+            ],
+            "correct": 1,
+            "explication": "Le cours mentionne explicitement que la réaction d'Hoffmann a pour inconvénient d'être non sélective, ce qui peut conduire à un mélange d'amines de différentes classes."
+        },
+        {
+            "question": "En considérant la suite de réactions d'Hoffmann, quel est le produit final de la réaction entre l'ammoniac ($NH_3$) et trois équivalents d'iodométhane ($CH_3I$) en présence d'une base ($HO^-$) ?",
+            "options": [
+                "$CH_3NH_2$ (méthylamine)",
+                "$(CH_3)_2NH$ (diméthylamine)",
+                "$(CH_3)_3N$ (triméthylamine)",
+                "$(CH_3)_4N^+I^-$ (iodure de tétraméthylammonium)"
+            ],
+            "correct": 3,
+            "explication": "C'est l'objectif de la situation problème. L'ammoniac réagit avec le premier CH3I pour donner $CH_3NH_3^+I^-$, qui est déprotoné en $CH_3NH_2$. Ce processus se répète trois fois pour former la triméthylamine, qui est encore nucléophile et peut réagir avec un quatrième CH3I pour former l'ion ammonium quaternaire : $(CH_3)_4N^+I^-$."
+        },
+        {
+            "question": "Pourquoi les amines tertiaires aliphatiques ($R_3N$) ont-elles des températures d'ébullition généralement plus basses que les amines primaires ($RNH_2$) de masse molaire comparable ?",
+            "options": [
+                "Les amines tertiaires ne peuvent pas former de liaisons hydrogène entre elles.",
+                "Les amines tertiaires sont moins polaires.",
+                "Les amines tertiaires sont plus volatiles.",
+                "Les amines tertiaires ont des masses molaires plus faibles."
+            ],
+            "correct": 0,
+            "explication": "Les amines tertiaires n'ont pas d'atome d'hydrogène lié à l'azote, elles ne peuvent donc pas former de liaisons hydrogène intermoléculaires, ce qui abaisse leur point d'ébullition par rapport aux amines primaires qui en forment."
+        },
+        {
+            "question": "Quelle est la demi-équation de la réaction d'oxydation de l'ammoniac en ion ammonium ($NH_4^+$) ?",
+            "options": [
+                "$NH_3 + 2H_2O \\rightarrow NH_4^+ + 2OH^-$",
+                "$NH_3 + H_2O \\rightarrow NH_4^+ + OH^-$",
+                "$NH_3 + H_3O^+ \\rightarrow NH_4^+ + H_2O$",
+                "$NH_3 + 2H^+ \\rightarrow NH_4^+$"
+            ],
+            "correct": 2,
+            "explication": "Il ne s'agit pas d'une oxydation mais d'une réaction acido-basique. Le cours définit les amines comme des bases de Bronsted capables de capter un proton ($H^+$ ou $H_3O^+$). L'équation montre la capture du proton."
+        },
+        {
+            "question": "Quel est le nom correct de l'ion $[(C_2H_5)_3N-CH_3]^+$ ?",
+            "options": [
+                "Ion triéthylméthylammonium",
+                "Ion éthyltriméthylammonium",
+                "Ion N,N,N-triéthylméthanaminium",
+                "Ion tétraéthylammonium"
+            ],
+            "correct": 2,
+            "explication": "Le cours indique que le nom de l'ion ammonium s'obtient en accolant 'ammonium' au préfixe des substituants. Pour cet ion, il s'agit d'un ion ammonium substitué par trois groupes éthyle et un groupe méthyle, d'où le nom 'triéthylméthylammonium'."
+        },
+        {
+            "question": "Un composé a pour nom 'N-éthyl, N-méthylpropanamine'. Quelle est sa formule semi-développée ?",
+            "options": [
+                "$CH_3-CH_2-CH_2-NH-CH_2-CH_3$",
+                "$CH_3-CH_2-CH_2-N(CH_3)-CH_2-CH_3$",
+                "$CH_3-CH_2-N(CH_3)-CH_2-CH_3$",
+                "$(CH_3)_3N$"
+            ],
+            "correct": 1,
+            "explication": "Le nom indique une chaîne principale 'propanamine' (3 carbones). L'atome d'azote est substitué par un groupe éthyle et un groupe méthyle, d'où la formule $CH_3-CH_2-CH_2-N(CH_3)-CH_2-CH_3$."
+        },
+        {
+            "question": "Quel est le rôle de la base ($HO^-$) dans les équations de la réaction d'Hoffmann présentées à la fin du document ?",
+            "options": [
+                "Elle agit comme un catalyseur en se régénérant.",
+                "Elle est le nucléophile principal.",
+                "Elle déprotonne l'ion alkylammonium pour libérer l'amine libre.",
+                "Elle permet la substitution nucléophile."
+            ],
+            "correct": 2,
+            "explication": "Dans les équations, la base $HO^-$ réagit avec l'ion halogénure d'alkylammonium ($RNH_3^+I^-$) pour arracher un proton, formant l'amine ($RNH_2$), de l'eau et un sel ($KI$)."
+        },
+        {
+            "question": "Pourquoi l'ammoniac est-il plus soluble dans l'eau que la triéthylamine ($(C_2H_5)_3N$) ?",
+            "options": [
+                "Parce que l'ammoniac a une masse molaire plus faible.",
+                "Parce que l'ammoniac peut former plus de liaisons hydrogène avec l'eau (3 donneurs H).",
+                "Parce que la triéthylamine est apolaire.",
+                "Parce que l'ammoniac est plus basique."
+            ],
+            "correct": 1,
+            "explication": "La solubilité dans l'eau est due aux liaisons hydrogène. L'ammoniac a trois atomes d'hydrogène polaires, ce qui lui permet de former de nombreuses liaisons hydrogène. La triéthylamine n'a pas d'hydrogène sur l'azote et ne peut donc pas être donneur de liaison hydrogène avec l'eau, ce qui diminue sa solubilité."
+        },
+        {
+            "question": "Quelle est la géométrie autour de l'atome d'azote dans l'ion tétraméthylammonium ($(CH_3)_4N^+$) ?",
+            "options": [
+                "Pyramide à base triangulaire",
+                "En forme de V",
+                "Tétraédrique",
+                "Linéaire"
+            ],
+            "correct": 2,
+            "explication": "L'ion ammonium quaternaire possède quatre substituants autour de l'azote et n'a pas de doublet libre. Sa géométrie est donc tétraédrique (similaire à celle du méthane $CH_4$)."
+        },
+        {
+            "question": "Un élève veut synthétiser de la triméthylamine pure à partir d'ammoniac et d'iodométhane. Pourquoi cette synthèse est-elle difficile à réaliser avec un rendement élevé en triméthylamine pure ?",
+            "options": [
+                "La réaction est trop lente.",
+                "La triméthylamine formée réagit avec l'iodométhane pour former un sel d'ammonium quaternaire.",
+                "L'ammoniac ne réagit pas avec l'iodométhane.",
+                "La triméthylamine se décompose à haute température."
+            ],
+            "correct": 1,
+            "explication": "La réaction d'Hoffmann n'est pas sélective. La triméthylamine formée est une amine tertiaire, elle est toujours nucléophile et peut réagir avec un autre équivalent d'iodométhane pour donner l'iodure de tétraméthylammonium."
+        },
+        {
+            "question": "Quelle est la différence fondamentale entre une liaison covalente normale et une liaison covalente dative ?",
+            "options": [
+                "Une liaison dative est plus faible.",
+                "Une liaison dative est plus polaire.",
+                "Dans une liaison dative, les deux électrons proviennent du même atome.",
+                "Une liaison dative n'existe que dans les ions."
+            ],
+            "correct": 2,
+            "explication": "La définition donnée dans le cours est claire : la liaison N-C est une liaison covalente dative car les deux électrons sont apportés par un seul atome (l'azote), contrairement à une liaison covalente normale où chaque atome apporte un électron."
+        },
+        {
+            "question": "En considérant la basicité, rangez les espèces suivantes dans l'ordre croissant de basicité (de la moins basique à la plus basique) : $C_6H_5-NH_2$ (aniline), $CH_3-NH_2$ (méthylamine), $NH_3$ (ammoniac).",
+            "options": [
+                "$NH_3 < C_6H_5-NH_2 < CH_3-NH_2$",
+                "$C_6H_5-NH_2 < NH_3 < CH_3-NH_2$",
+                "$CH_3-NH_2 < C_6H_5-NH_2 < NH_3$",
+                "$C_6H_5-NH_2 < CH_3-NH_2 < NH_3$"
+            ],
+            "correct": 1,
+            "explication": "L'aniline est la moins basique car son doublet est délocalisé dans le cycle aromatique. L'effet donneur du groupe méthyle rend la méthylamine plus basique que l'ammoniac. Donc l'ordre est : aniline < ammoniac < méthylamine."
+        },
+        {
+            "question": "Quel est le nom IUPAC de l'amine suivante : $CH_3-CH_2-N(CH_3)-CH_2-CH_2-CH_3$ ?",
+            "options": [
+                "N-méthyléthylpropanamine",
+                "N-éthyl, N-méthylbutanamine",
+                "N-éthyl, N-méthylpropanamine",
+                "N,N-diéthylpropanamine"
+            ],
+            "correct": 2,
+            "explication": "La chaîne principale la plus longue liée à l'azote est le propane (3 carbones, $CH_3CH_2CH_2-$). Les deux autres groupes sont un éthyle ($CH_3CH_2-$) et un méthyle ($CH_3-$), qui sont des substituants sur l'azote, nommés par ordre alphabétique : N-éthyl, N-méthylpropanamine."
+        },
+        {
+            "question": "La réaction d'Hoffmann est une réaction de substitution nucléophile. Sur quel atome se produit la substitution ?",
+            "options": [
+                "L'atome d'azote",
+                "L'atome d'hydrogène de l'amine",
+                "L'atome de carbone de l'halogénure d'alkyle",
+                "L'atome d'halogène"
+            ],
+            "correct": 2,
+            "explication": "C'est une substitution nucléophile sur le carbone de l'halogénure d'alkyle. Le nucléophile (l'amine) attaque le carbone électrophile, et l'halogène part comme groupe sortant."
+        },
+        {
+            "question": "Quel est le produit de la réaction entre l'ammoniac et l'acide chlorhydrique ($HCl$) ?",
+            "options": [
+                "$NH_2Cl$",
+                "$NH_4^+Cl^-$ (chlorure d'ammonium)",
+                "$NH_3Cl$",
+                "$N_2 + HCl$"
+            ],
+            "correct": 1,
+            "explication": "C'est une réaction acido-basique. L'ammoniac, base, capte un proton de l'acide chlorhydrique pour former l'ion ammonium ($NH_4^+$) et l'ion chlorure ($Cl^-$), ce qui donne le sel chlorure d'ammonium."
+        },
+        {
+            "question": "Quelle est la différence entre une amine aromatique et une amine aliphatique ?",
+            "options": [
+                "Les amines aromatiques sont toutes des solides.",
+                "Une amine aromatique a au moins un groupe aryle lié à l'atome d'azote.",
+                "Les amines aromatiques ne sont pas basiques.",
+                "Les amines aromatiques ont des odeurs agréables."
+            ],
+            "correct": 1,
+            "explication": "Le cours définit une amine aromatique par la présence d'un groupe aryle (ex: $C_6H_5-$) lié à l'atome d'azote, contrairement aux amines aliphatiques où tous les substituants sont des groupements alkyles."
+        },
+        {
+            "question": "En se référant au mécanisme de la réaction d'Hoffmann, quelle serait l'équation de la première étape de la réaction entre l'éthylamine ($CH_3CH_2NH_2$) et le bromoéthane ($CH_3CH_2Br$) ?",
+            "options": [
+                "$CH_3CH_2NH_2 + CH_3CH_2Br \\rightarrow CH_3CH_2NH-CH_2CH_3 + HBr$",
+                "$CH_3CH_2NH_2 + CH_3CH_2Br \\rightarrow (CH_3CH_2)_2NH_2^+Br^-$",
+                "$CH_3CH_2NH_2 + CH_3CH_2Br \\rightarrow CH_3CH_2-NH-CH_2CH_3 + Br^- + H^+$",
+                "$CH_3CH_2NH_2 + CH_3CH_2Br \\rightarrow CH_3CH_2-NH_2^+ -CH_2CH_3 + Br^-$"
+            ],
+            "correct": 3,
+            "explication": "La première étape est la formation d'un sel d'alkylammonium. Le nucléophile (l'éthylamine) attaque le carbone électrophile du bromoéthane, formant l'ion ($CH_3CH_2NH_2^+CH_2CH_3$) et l'ion bromure ($Br^-$)."
+        },
+        {
+            "question": "Pourquoi les amines primaires et secondaires peuvent-elles former des liaisons hydrogène entre elles, contrairement aux amines tertiaires ?",
+            "options": [
+                "Seules les amines primaires et secondaires sont polaires.",
+                "Seules les amines primaires et secondaires possèdent au moins un atome d'hydrogène lié à l'azote.",
+                "Les amines tertiaires ont une géométrie différente.",
+                "Les amines tertiaires sont trop encombrées."
+            ],
+            "correct": 1,
+            "explication": "Pour qu'une liaison hydrogène intermoléculaire se forme, il faut un atome d'hydrogène lié à un atome très électronégatif (ici N-H). Les amines tertiaires n'ont pas de tel hydrogène, donc elles ne peuvent pas être des donneurs de liaison hydrogène."
+        },
+        {
+            "question": "La réaction d'Hoffmann entre une amine et un halogénure d'alkyle est-elle une réaction d'addition ou de substitution ?",
+            "options": [
+                "Une addition électrophile",
+                "Une addition nucléophile",
+                "Une substitution électrophile",
+                "Une substitution nucléophile"
+            ],
+            "correct": 3,
+            "explication": "Le cours le précise à plusieurs reprises : c'est une réaction de substitution nucléophile. Le nucléophile (amine) remplace le groupe partant (halogène) sur l'atome de carbone."
+        }
+    ]
+}

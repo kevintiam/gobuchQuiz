@@ -1,0 +1,231 @@
+{
+    "metadata": {
+        "unite": "Chimie Organique",
+        "niveau": "Terminale C-D",
+        "lecon": "Leçon 1",
+        "titre": "Propriétés chimiques des alcools",
+        "description": "Évaluation complète sur l'oxydation, la déshydratation, l'estérification, l'identification et la synthèse des alcools."
+    },
+    "questions": [
+        {
+            "question": "Quelle est l'équation-bilan exacte de la réaction entre un alcool et le sodium ?",
+            "options": [
+                "$R-OH+Na\\rightarrow R-O^{-}+Na^{+}+H_{2}$",
+                "$R-OH+Na\\rightarrow R-O^{-}+Na^{+}+\\frac{1}{2}H_{2}$",
+                "$R-OH+Na^{+}\\rightarrow R-O^{-}+Na$",
+                "$2R-OH+Na\\rightarrow 2R-O^{-}+Na^{+}+H_{2}$"
+            ],
+            "correct": 1,
+            "explication": "C'est une réaction d'oxydoréduction vive qui produit du dihydrogène et un alcoolate de sodium selon l'équation : $R-OH+Na\\rightarrow R-O^{-}+Na^{+}+\\frac{1}{2}H_{2}$."
+        },
+        {
+            "question": "Quelles sont les conditions expérimentales et le produit de la déshydratation intramoléculaire du butan-2-ol ?",
+            "options": [
+                "À $250^{\\circ}C$ avec $Al_{2}O_{3}$, produit un éther-oxyde",
+                "À $400^{\\circ}C$ avec $Al_{2}O_{3}$, produit le but-2-ène ($CH_{3}-CH=CH-CH_{3}$) et de l'eau",
+                "À $300^{\\circ}C$ sur du cuivre, produit une cétone",
+                "À $400^{\\circ}C$ avec $H_{2}SO_{4}$, produit un aldéhyde"
+            ],
+            "correct": 1,
+            "explication": "La déshydratation intramoléculaire a lieu à $400^{\\circ}C$ en présence de $Al_{2}O_{3}$ et conduit à un alcène (ici, le but-2-ène)."
+        },
+        {
+            "question": "Quelle est l'équation-bilan de l'oxydation ménagée d'un alcool primaire si le dioxygène de l'air est en défaut (lampe sans flamme) ?",
+            "options": [
+                "$R-CH_{2}-OH+O_{2}\\rightarrow R-COOH+H_{2}O$",
+                "$R-CH_{2}-OH+\\frac{1}{2}O_{2}\\rightarrow R-CHO+H_{2}O$",
+                "$R-CH(OH)-R'+\\frac{1}{2}O_{2}\\rightarrow R-CO-R'+H_{2}O$",
+                "$R-CH_{2}-OH\\rightarrow R-CHO+H_{2}$"
+            ],
+            "correct": 1,
+            "explication": "En défaut de dioxygène, l'alcool primaire s'oxyde pour former un aldéhyde et de l'eau."
+        },
+        {
+            "question": "Que se passe-t-il lors de la tentative d'oxydation ménagée d'un alcool tertiaire ?",
+            "options": [
+                "Il s'oxyde en aldéhyde",
+                "Il s'oxyde en cétone",
+                "Il s'oxyde en acide carboxylique",
+                "Il ne subit pas d'oxydation ménagée"
+            ],
+            "correct": 3,
+            "explication": "Le cours précise formellement que les alcools tertiaires ne subissent pas d'oxydation ménagée."
+        },
+        {
+            "question": "Quel est le résultat du test d'un aldéhyde ($R-CHO$) avec le réactif de Schiff ?",
+            "options": [
+                "Coloration rose (+)",
+                "Précipité jaune (+)",
+                "Incolore (-)",
+                "Le papier pH rougit (+)"
+            ],
+            "correct": 0,
+            "explication": "Le réactif de Schiff donne une coloration rose (test positif) spécifiquement avec les aldéhydes."
+        },
+        {
+            "question": "Quel est le produit de l'oxydation d'un alcool secondaire ($R-CH(OH)-R'$), quelle que soit la quantité d'oxydant ?",
+            "options": [
+                "Un aldéhyde ($R-CHO$)",
+                "Un acide carboxylique ($R-COOH$)",
+                "Une cétone ($R-CO-R'$)",
+                "Un ester ($R-COO-R'$)"
+            ],
+            "correct": 2,
+            "explication": "Les alcools secondaires conduisent aux cétones, peu importe que l'oxydant soit en défaut ou en excès."
+        },
+        {
+            "question": "Quelle est l'équation générale de la réaction d'estérification ?",
+            "options": [
+                "$R-COOH+R'-OH\\rightarrow R-CO-R'+H_{2}O$",
+                "$R-COOH+R'-OH\\rightleftharpoons R-COO-R'+H_{2}O$",
+                "$R-CHO+R'-OH\\rightleftharpoons R-COO-R'+H_{2}$",
+                "$R-COOH+R'-OH\\rightleftharpoons R-O-R'+H_{2}O$"
+            ],
+            "correct": 1,
+            "explication": "C'est l'action d'un acide carboxylique sur un alcool conduisant à la formation d'un ester ($R-COO-R'$) et d'eau. La réaction est réversible."
+        },
+        {
+            "question": "Quel est le bilan de l'oxydation d'un alcool primaire par l'ion dichromate ($Cr_{2}O_{7}^{2-}$) en excès ?",
+            "options": [
+                "$3R-CH_{2}-OH+2Cr_{2}O_{7}^{2-}+16H_{3}O^{+}\\rightarrow 3R-COOH+4Cr^{3+}+27H_{2}O$",
+                "$5R-CH_{2}-OH+2MnO_{4}^{-}+6H_{3}O^{+}\\rightarrow 5R-CHO+2Mn^{2+}+14H_{2}O$",
+                "$3R-CH(OH)-R'+2Cr_{2}O_{7}^{2-}+8H_{3}O^{+}\\rightarrow 3R-CO-R'+4Cr^{3+}+15H_{2}O$",
+                "$R-CH_{2}-OH+O_{2}\\rightarrow R-COOH+H_{2}O$"
+            ],
+            "correct": 0,
+            "explication": "L'oxydant en excès conduit à la formation d'un acide carboxylique ($R-COOH$). L'équation finale équilibrée implique 3 alcools pour 2 dichromates."
+        },
+        {
+            "question": "Quelle est l'équation de la déshydratation intermoléculaire entre l'éthanol et le méthanol ?",
+            "options": [
+                "$CH_{3}-CH_{2}-OH+HO-CH_{3}\\xrightarrow{400^{\\circ}C} CH_{2}=CH_{2}+CH_{3}OH$",
+                "$CH_{3}-CH_{2}-OH+HO-CH_{3}\\xrightarrow{250^{\\circ}C} CH_{3}-CH_{2}-O-CH_{3}+H_{2}O$",
+                "$CH_{3}-CH_{2}-OH+HO-CH_{3}\\rightarrow CH_{3}-COO-CH_{3}+H_{2}O$",
+                "$CH_{3}-CH_{2}-OH+HO-CH_{3}\\rightarrow CH_{3}-CH_{2}-CH_{3}+H_{2}O+O_{2}$"
+            ],
+            "correct": 1,
+            "explication": "À $250^{\\circ}C$ avec $Al_{2}O_{3}$, la réaction conduit à la formation d'un éther-oxyde (ici, le méthoxyéthane) et d'eau."
+        },
+        {
+            "question": "Comment définit-on le degré alcoolique $d^{\\circ}$ d'une boisson (comme le bilibili) selon le cours ?",
+            "options": [
+                "Le volume d'eau contenu dans $100\\text{ mL}$ d'alcool",
+                "La masse d'alcool pur dans $1\\text{ L}$ de solution",
+                "Le volume d'alcool pur (en $\\text{mL}$) contenu dans $100\\text{ mL}$ de boisson",
+                "La concentration molaire de l'éthanol en $\\text{mol/L}$"
+            ],
+            "correct": 2,
+            "explication": "Le degré alcoolique noté $d^{\\circ}$ correspond au volume d'alcool pur (en $mL$) contenu dans $100\\text{ mL}$ de la boisson."
+        },
+        {
+            "question": "Quels sont les couples d'oxydoréduction mis en jeu lors de la réaction entre un alcool et le sodium ?",
+            "options": [
+                "$Na^{+}/Na$ et $R-OH/R-O^{-}$",
+                "$Na/Na^{+}$ et $R-O^{-}/R-OH$",
+                "$H_{3}O^{+}/H_{2}$ et $Na^{+}/Na$",
+                "$R-CHO/R-CH_{2}OH$ et $Na^{+}/Na$"
+            ],
+            "correct": 0,
+            "explication": "La réaction met en évidence la mobilité de l'atome d'hydrogène et fait intervenir les couples redox $Na^{+}/Na$ et $R-OH/R-O^{-}$."
+        },
+        {
+            "question": "Quelle est l'équation de la préparation d'un alcool par hydratation d'un alcène au laboratoire ?",
+            "options": [
+                "$C_{n}H_{2n+2}+H_{2}O\\rightarrow C_{n}H_{2n+2}O$",
+                "$C_{n}H_{2n}+H_{2}O\\rightarrow C_{n}H_{2n+2}O$",
+                "$C_{n}H_{2n-2}+2H_{2}O\\rightarrow C_{n}H_{2n+2}O_{2}$",
+                "$C_{n}H_{2n}+H_{2}\\rightarrow C_{n}H_{2n+2}$"
+            ],
+            "correct": 1,
+            "explication": "Un alcène ($C_{n}H_{2n}$) réagit avec de l'eau ($H_{2}O$) en présence d'acide sulfurique pour former un alcool ($C_{n}H_{2n+2}O$)."
+        },
+        {
+            "question": "En l'absence d'air et à $300^{\\circ}C$ sur du cuivre incandescent, quelle réaction subit un alcool primaire ?",
+            "options": [
+                "$R-CH_{2}-OH\\rightarrow R-COOH+H_{2}$",
+                "$R-CH_{2}-OH\\rightarrow R-CHO+H_{2}O$",
+                "$R-CH_{2}-OH\\rightarrow R-CHO+H_{2}$",
+                "$R-CH(OH)-R'\\rightarrow R-CO-R'+H_{2}$"
+            ],
+            "correct": 2,
+            "explication": "Il s'agit d'une déshydrogénation catalytique : l'alcool primaire perd du dihydrogène ($H_{2}$) pour former un aldéhyde ($R-CHO$)."
+        },
+        {
+            "question": "Quel précipité caractérise la présence du groupe carbonyle (aldéhyde ou cétone) lors du test à la $2,4\\text{-D.N.P.H.}$ ?",
+            "options": [
+                "Précipité blanc",
+                "Précipité rouge brique",
+                "Précipité jaune (+)",
+                "Miroir d'argent"
+            ],
+            "correct": 2,
+            "explication": "Selon le tableau des tests du cours, la $2,4\\text{-D.N.P.H.}$ forme un précipité jaune en présence d'un aldéhyde ou d'une cétone."
+        },
+        {
+            "question": "Quelle est l'équation de la demi-réaction de réduction de l'ion permanganate ($MnO_{4}^{-}$) en milieu acide ?",
+            "options": [
+                "$MnO_{4}^{-}+8H_{3}O^{+}+5e^{-}\\rightarrow Mn^{2+}+12H_{2}O$",
+                "$MnO_{4}^{-}+4H^{+}+3e^{-}\\rightarrow MnO_{2}+2H_{2}O$",
+                "$Cr_{2}O_{7}^{2-}+14H_{3}O^{+}+6e^{-}\\rightarrow 2Cr^{3+}+21H_{2}O$",
+                "$MnO_{4}^{-}+e^{-}\\rightarrow MnO_{4}^{2-}$"
+            ],
+            "correct": 0,
+            "explication": "Le cours précise cette demi-équation lors de l'oxydation en solution aqueuse : $MnO_{4}^{-}+8H_{3}O^{+}+5e^{-}\\rightarrow Mn^{2+}+12H_{2}O$."
+        },
+        {
+            "question": "Quelle est l'équation générale de la réaction d'hydrolyse d'un ester (réaction inverse de l'estérification) ?",
+            "options": [
+                "$R-COO-R'+H_{2}O\\rightarrow R-COOH+R'-OH$",
+                "$R-COO-R'+Na^{+}+OH^{-}\\rightarrow R-COO^{-}+Na^{+}+R'-OH$",
+                "$R-COOH+R'-OH\\rightarrow R-COO-R'+H_{2}O$",
+                "$R-CO-R'+H_{2}O\\rightarrow R-COOH+R'H$"
+            ],
+            "correct": 0,
+            "explication": "L'hydrolyse est la réaction entre un ester et l'eau pour redonner l'acide carboxylique et l'alcool de départ."
+        },
+        {
+            "question": "Quelle est l'équation de la fermentation alcoolique du glucose ($C_{6}H_{12}O_{6}$) en anaérobiose ?",
+            "options": [
+                "$C_{6}H_{12}O_{6}+6O_{2}\\rightarrow 6CO_{2}+6H_{2}O$",
+                "$C_{6}H_{12}O_{6}\\rightarrow 2CH_{3}-CH_{2}-OH+2CO_{2}$",
+                "$C_{6}H_{12}O_{6}\\rightarrow 3CH_{3}-CH_{2}-OH$",
+                "$C_{6}H_{12}O_{6}\\rightarrow 2CH_{3}-CH(OH)-COOH$"
+            ],
+            "correct": 1,
+            "explication": "Les alcools sont préparés par fermentation des sucres fermentescibles en anaérobiose, produisant de l'éthanol et du dioxyde de carbone."
+        },
+        {
+            "question": "Dans quel domaine spécifique les polyols sont-ils utilisés comme antigel selon le cours ?",
+            "options": [
+                "L'industrie alimentaire",
+                "La fabrication des explosifs",
+                "L'industrie cosmétique",
+                "La métallurgie"
+            ],
+            "correct": 1,
+            "explication": "La section \"Utilisations des alcools\" précise que les polyols sont utilisés comme antigel dans la fabrication des explosifs."
+        },
+        {
+            "question": "Quelles sont les trois caractéristiques principales de la réaction d'estérification ?",
+            "options": [
+                "Rapide, exothermique, totale",
+                "Lente, athermique, réversible (ou limitée)",
+                "Lente, endothermique, totale",
+                "Rapide, athermique, limitée"
+            ],
+            "correct": 1,
+            "explication": "L'estérification est une réaction lente, athermique et réversible (limitée par la réaction inverse d'hydrolyse)."
+        },
+        {
+            "question": "Quelle est la demi-équation électronique de l'oxydation d'un alcool primaire en aldéhyde en milieu acide ?",
+            "options": [
+                "$R-CH_{2}-OH+H_{2}O\\rightarrow R-COOH+4H^{+}+4e^{-}$",
+                "$R-CH_{2}-OH+2H_{2}O\\rightarrow R-CHO+2H_{3}O^{+}+2e^{-}$",
+                "$R-CH(OH)-R'+2H_{2}O\\rightarrow R-CO-R'+2H_{3}O^{+}+2e^{-}$",
+                "$R-CHO+3H_{2}O\\rightarrow R-COOH+2H_{3}O^{+}+2e^{-}$"
+            ],
+            "correct": 1,
+            "explication": "Le cours fournit cette demi-équation pour l'oxydation ménagée lorsque l'oxydant est en défaut : $R-CH_{2}-OH+2H_{2}O\\rightarrow R-CHO+2H_{3}O^{+}+2e^{-}$."
+        }
+    ]
+}
